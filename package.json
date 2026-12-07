@@ -179,7 +179,7 @@
     "autoprefixer": "10.7.0",
     "chokidar": "6.0.0",
     "commitlint-pre-push": "1.0.2",
-    "cssnano": "9.9.0",
+    "cssnano": "10.0.1",
     "eslint": "9.39.5",
     "eslint-config-prettier": "10.1.9",
     "eslint-plugin-jsx-a11y": "6.10.2",
