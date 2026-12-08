@@ -1,8 +1,10 @@
 /** @type {import("stylelint").Config} */
 export default {
-  customSyntax: "postcss-scss",
+  extends: ["stylelint-config-recommended-scss"],
   plugins: ["stylelint-plugin-use-baseline"],
   rules: {
+    // Conflicts with Prettier's line breaks in long calc() expressions
+    "scss/operator-no-newline-after": null,
     // Keep in sync with the Baseline year in .browserslistrc
     "plugin/use-baseline": [
       true,
