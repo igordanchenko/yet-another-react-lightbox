@@ -77,6 +77,13 @@ export function saveAs(source: string | Blob, name?: string) {
 
   if (typeof source === "string") {
     link.href = source;
+
+    // ignore unsafe URL schemes (`javascript:` and similar schemes execute in the page context);
+    // `link.protocol` is normalized by the browser's URL parser (lowercased, whitespace and control characters stripped)
+    if (!["http:", "https:", "blob:", "data:"].includes(link.protocol)) {
+      return;
+    }
+
     if (link.origin !== window.location.origin) {
       if (corsEnabled(link.href)) {
         download(source, name);
