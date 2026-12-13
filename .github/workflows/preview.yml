@@ -51,4 +51,4 @@ jobs:
         uses: igordanchenko/actions/prune-package-json@70afc5be4de156d0dd40c8ae40fec49e8ff84fc1 # v1.3.4
 
       - name: Publish preview
-        run: npx --yes -- pkg-pr-new publish --no-template
+        uses: igordanchenko/actions/pkg-pr-new@fd3cdee2c2fe18e71eb00299a9fb0df48d7575c5 # v1.5.0
