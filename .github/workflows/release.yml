@@ -47,7 +47,7 @@ jobs:
         run: npm run size
 
       - name: Audit signatures
-        run: npm audit signatures
+        uses: igordanchenko/actions/audit-signatures@2f259d51e9645eeb7a2c311aff065d42e8898da9 # v1.6.0
 
       - name: Record bundle size
         uses: igordanchenko/actions/bundle-size@977827a1892c52e897eadd50846d512ba12ddbfc # v1.4.0
