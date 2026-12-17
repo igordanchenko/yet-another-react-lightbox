@@ -1,9 +1,8 @@
 name: CI
 
 on:
-  push:
-    branches: [main, next]
   pull_request:
+  workflow_call:
   workflow_dispatch:
 
 permissions:
@@ -15,7 +14,7 @@ concurrency:
 
 jobs:
   test:
-    name: Node.js ${{ matrix.node }} / ${{ matrix.os }}
+    name: Node.js ${{ matrix.node }}, ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 30
 
@@ -55,7 +54,7 @@ jobs:
 
   ci:
     name: CI
-    if: always()
+    if: ${{ !cancelled() }}
     needs: [test]
     runs-on: ubuntu-latest
     timeout-minutes: 5

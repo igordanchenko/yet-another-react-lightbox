@@ -14,8 +14,15 @@ concurrency:
   group: ${{ github.workflow }}
 
 jobs:
+  ci:
+    name: CI
+    uses: ./.github/workflows/ci.yml
+    permissions:
+      contents: read
+
   release:
     name: Release
+    needs: [ci]
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
@@ -36,15 +43,6 @@ jobs:
 
       - name: Build
         run: npm run build
-
-      - name: Test
-        run: npm run test
-
-      - name: Lint
-        run: npm run lint
-
-      - name: Size
-        run: npm run size
 
       - name: Audit signatures
         uses: igordanchenko/actions/audit-signatures@f6315808671accd0e68a58ec9ec636b6fa8e048e # v1.6.1
