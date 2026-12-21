@@ -45,15 +45,15 @@ jobs:
         run: npm run build
 
       - name: Audit signatures
-        uses: igordanchenko/actions/audit-signatures@f6315808671accd0e68a58ec9ec636b6fa8e048e # v1.6.1
+        uses: igordanchenko/actions/audit-signatures@cf3464e153e558b95b599cb569f8de868d379782 # v1.6.2
 
       - name: Record bundle size
-        uses: igordanchenko/actions/bundle-size@977827a1892c52e897eadd50846d512ba12ddbfc # v1.4.0
+        uses: igordanchenko/actions/bundle-size@cf3464e153e558b95b599cb569f8de868d379782 # v1.6.2
 
       - name: Prune package.json
-        uses: igordanchenko/actions/prune-package-json@977827a1892c52e897eadd50846d512ba12ddbfc # v1.4.0
+        uses: igordanchenko/actions/prune-package-json@cf3464e153e558b95b599cb569f8de868d379782 # v1.6.2
 
       - name: Release
-        uses: igordanchenko/actions/semantic-release@977827a1892c52e897eadd50846d512ba12ddbfc # v1.4.0
+        uses: igordanchenko/actions/semantic-release@cf3464e153e558b95b599cb569f8de868d379782 # v1.6.2
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
