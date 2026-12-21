@@ -50,7 +50,7 @@ jobs:
         run: npm run size
 
       - name: Audit signatures
-        uses: igordanchenko/actions/audit-signatures@f6315808671accd0e68a58ec9ec636b6fa8e048e # v1.6.1
+        uses: igordanchenko/actions/audit-signatures@cf3464e153e558b95b599cb569f8de868d379782 # v1.6.2
 
   ci:
     name: CI

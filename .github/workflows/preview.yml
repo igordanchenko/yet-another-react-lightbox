@@ -45,10 +45,10 @@ jobs:
         run: npm run size
 
       - name: Audit signatures
-        uses: igordanchenko/actions/audit-signatures@f6315808671accd0e68a58ec9ec636b6fa8e048e # v1.6.1
+        uses: igordanchenko/actions/audit-signatures@cf3464e153e558b95b599cb569f8de868d379782 # v1.6.2
 
       - name: Prune package.json
-        uses: igordanchenko/actions/prune-package-json@977827a1892c52e897eadd50846d512ba12ddbfc # v1.4.0
+        uses: igordanchenko/actions/prune-package-json@cf3464e153e558b95b599cb569f8de868d379782 # v1.6.2
 
       - name: Publish preview
-        uses: igordanchenko/actions/pkg-pr-new@fd3cdee2c2fe18e71eb00299a9fb0df48d7575c5 # v1.5.0
+        uses: igordanchenko/actions/pkg-pr-new@cf3464e153e558b95b599cb569f8de868d379782 # v1.6.2
