@@ -202,7 +202,7 @@
     "rimraf": "6.1.5",
     "rollup": "4.71.1",
     "rollup-plugin-dts": "6.5.1",
-    "sass": "1.109.0",
+    "sass": "2.3.0",
     "size-limit": "14.3.0",
     "stylelint": "18.2.0",
     "stylelint-config-recommended-scss": "18.0.0",
