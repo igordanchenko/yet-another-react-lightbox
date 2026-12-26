@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { Callback, PLUGIN_CAPTIONS, RenderFunction } from "../../index.js";
+import { PLUGIN_CAPTIONS } from "../../index.js";
 
 import { Captions } from "./Captions.js";
 

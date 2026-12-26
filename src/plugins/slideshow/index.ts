@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { Callback, PLUGIN_SLIDESHOW, RenderFunction } from "../../index.js";
+import { PLUGIN_SLIDESHOW } from "../../index.js";
 import { Slideshow } from "./Slideshow.js";
 
 declare module "../../types.js" {

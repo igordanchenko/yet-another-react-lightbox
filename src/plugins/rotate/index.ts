@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { Callback, PLUGIN_ROTATE, RenderFunction } from "../../index.js";
+import { PLUGIN_ROTATE } from "../../index.js";
 import { Rotate } from "./Rotate.js";
 
 declare module "../../types.js" {

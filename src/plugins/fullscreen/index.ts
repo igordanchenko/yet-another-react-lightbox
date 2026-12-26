@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { Callback, PLUGIN_FULLSCREEN, RenderFunction } from "../../index.js";
+import { PLUGIN_FULLSCREEN } from "../../index.js";
 import { Fullscreen } from "./Fullscreen.js";
 
 declare module "../../types.js" {

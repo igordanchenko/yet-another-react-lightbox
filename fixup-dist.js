@@ -1,6 +1,7 @@
 import os from "os";
 import fs from "fs";
 import path from "path";
+import ts from "typescript";
 import { globSync } from "glob";
 import chokidar from "chokidar";
 
@@ -69,30 +70,68 @@ function cleanupSideEffectImports(file) {
 }
 
 /**
- * Fixup plugin's imports.
+ * Parse TypeScript declarations.
  *
- * @param {string} file - file name
+ * @param {string} data - file contents
+ * @returns {ts.SourceFile} - syntax tree
  */
-function fixupPluginsImports(file) {
-  const parts = file.split(path.sep);
-  if (parts.length === 4) {
-    const plugin = parts[2];
+function parseDeclarations(data) {
+  return ts.createSourceFile("index.d.ts", data, ts.ScriptTarget.Latest);
+}
 
-    const parseImports = (data) => {
-      const importsMatch = [...data.matchAll(/import\s*\{(.*)}\s*from\s*['"]\.\.\/\.\.\/(?:types|index).js['"]/g)];
-      return importsMatch.length > 0 ? importsMatch[0][1].split(/[ ,]+/).filter(Boolean) : [];
-    };
+/**
+ * List names exported from the types bundle.
+ *
+ * @returns {Set<string>} - exported names
+ */
+function listExportedTypes() {
+  const { statements } = parseDeclarations(readFile(`${ROOT}/types.d.ts`));
+  return new Set(
+    statements
+      .filter(ts.isExportDeclaration)
+      .flatMap(({ exportClause }) => exportClause.elements.map(({ name }) => name.text)),
+  );
+}
 
-    editFile(file, (data) => {
-      const imports = new Set();
-      parseImports(data).forEach(imports.add, imports);
-      parseImports(readFile(`src/plugins/${plugin}/index.ts`)).forEach(imports.add, imports);
-      return data.replaceAll(
-        /import\s*\{.*}\s*from\s*['"]\.\.\/\.\.\/types.js['"]/g,
-        `import { ${Array.from(imports).join(", ")} } from '../../types.js'`,
-      );
+/**
+ * List identifiers that module augmentations refer to, leaving out the names they declare.
+ *
+ * @param {string} data - file contents
+ * @returns {Set<string>} - identifiers
+ */
+function listAugmentationReferences(data) {
+  const identifiers = new Set();
+
+  function visit(node) {
+    ts.forEachChild(node, (child) => {
+      if (ts.isIdentifier(child) && child !== node.name) identifiers.add(child.text);
+      visit(child);
     });
   }
+
+  parseDeclarations(data).statements.filter(ts.isModuleDeclaration).forEach(visit);
+
+  return identifiers;
+}
+
+/**
+ * Fixup plugin's imports.
+ *
+ * In the source code, module augmentations can refer to the types declared in `types.ts` without
+ * importing them. The published augmentations target the package entry point, where those names are
+ * out of scope, so import the ones they use.
+ *
+ * @param {string} file - file name
+ * @param {Set<string>} exportedTypes - names exported from the types bundle
+ */
+function fixupPluginsImports(file, exportedTypes) {
+  editFile(file, (data) => {
+    const used = [...listAugmentationReferences(data)].filter((name) => exportedTypes.has(name));
+    return data.replace(/import\s*\{(.*)}\s*from\s*['"]\.\.\/\.\.\/types\.js['"]/, (_, specifiers) => {
+      const imports = new Set([...specifiers.trim().split(/\s*,\s*/), ...used]);
+      return `import { ${[...imports].join(", ")} } from '../../types.js'`;
+    });
+  });
 }
 
 /**
@@ -120,9 +159,10 @@ function fixup(watchMode) {
       cleanupSideEffectImports(file);
     });
 
-    globSync(`${ROOT}/plugins/**/index.d.ts`).forEach((file) => {
+    const exportedTypes = listExportedTypes();
+    globSync(`${ROOT}/plugins/*/index.d.ts`).forEach((file) => {
       fixupPluginsModuleAugmentation(file);
-      fixupPluginsImports(file);
+      fixupPluginsImports(file, exportedTypes);
     });
 
     globSync(`${ROOT}/**/*-*.{js,d\\.ts}`).forEach((file) => {
