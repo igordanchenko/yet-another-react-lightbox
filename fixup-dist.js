@@ -190,19 +190,9 @@ function fixup(watchMode) {
  */
 function watch() {
   let timeout;
-  let running = false;
   chokidar.watch(ROOT).on("all", () => {
     clearTimeout(timeout);
-    timeout = setTimeout(() => {
-      if (!running) {
-        running = true;
-        try {
-          fixup(true);
-        } finally {
-          running = false;
-        }
-      }
-    }, 3_000);
+    timeout = setTimeout(fixup, 3_000, true);
   });
 }
 
@@ -210,7 +200,7 @@ function watch() {
  * Main entrypoint.
  */
 function main() {
-  if ([...process.argv].includes("-w")) {
+  if (process.argv.includes("-w")) {
     watch();
   } else {
     fixup();
