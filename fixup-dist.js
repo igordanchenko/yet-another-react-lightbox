@@ -35,9 +35,11 @@ function writeFile(file, data) {
  */
 function editFile(file, callback) {
   if (fs.existsSync(file)) {
-    let data = readFile(file);
-    data = callback(data);
-    writeFile(file, data);
+    const data = readFile(file);
+    const result = callback(data);
+
+    // unnecessary writes would keep re-triggering watch mode
+    if (result !== data) writeFile(file, result);
   }
 }
 
@@ -47,9 +49,9 @@ function editFile(file, callback) {
  * @param {string} file - file name
  */
 function fixupMainBundle(file) {
-  if (/"use client";/.test(file)) return;
-
   editFile(file, (data) => {
+    if (data.startsWith('"use client";')) return data;
+
     const regex = /import.*\r?\n/g;
     return ['"use client";', ...data.match(regex).map((line) => line.trim()), data.replaceAll(regex, "").trim()].join(
       os.EOL,
