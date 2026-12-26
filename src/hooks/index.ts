@@ -6,6 +6,7 @@ export * from "./useForkRef.js";
 export * from "./useLayoutEffect.js";
 export * from "./useLoseFocus.js";
 export * from "./useMotionPreference.js";
+export * from "./usePointerEvents.js";
 export * from "./useRTL.js";
 export * from "./useSensors.js";
 export * from "./useThrottle.js";
