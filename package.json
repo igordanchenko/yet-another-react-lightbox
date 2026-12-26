@@ -200,7 +200,7 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "rimraf": "6.1.5",
-    "rollup": "4.71.1",
+    "rollup": "5.2.1",
     "rollup-plugin-dts": "6.5.1",
     "sass": "1.109.0",
     "size-limit": "14.3.0",
