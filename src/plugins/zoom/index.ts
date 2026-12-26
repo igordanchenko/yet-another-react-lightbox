@@ -1,6 +1,7 @@
 import * as React from "react";
 
-import { Callback, PLUGIN_ZOOM, RenderFunction } from "../../index.js";
+// do not remove the "unused" imports
+import { Callback, PLUGIN_ZOOM, RenderFunction, Slide, SlideTypeKey } from "../../index.js";
 import { Zoom } from "./Zoom.js";
 
 declare module "../../types.js" {

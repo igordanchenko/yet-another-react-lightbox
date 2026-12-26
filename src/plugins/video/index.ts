@@ -1,3 +1,5 @@
+// do not remove the "unused" imports
+import { GenericSlide } from "../../index.js";
 import { Video } from "./Video.js";
 
 declare module "../../types.js" {
