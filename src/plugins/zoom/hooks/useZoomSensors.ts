@@ -8,10 +8,10 @@ import {
   useDocumentContext,
   useEventCallback,
   useLightboxState,
+  usePointerEvents,
 } from "../../../index.js";
 import { useZoomProps } from "./useZoomProps.js";
 import { useZoomState } from "./useZoomState.js";
-import { usePointerEvents } from "../../../hooks/usePointerEvents.js";
 
 function distance(pointerA: React.MouseEvent, pointerB: React.MouseEvent) {
   return Math.hypot(pointerA.clientX - pointerB.clientX, pointerA.clientY - pointerB.clientY);
