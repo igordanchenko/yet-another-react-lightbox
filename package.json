@@ -196,7 +196,7 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "rimraf": "6.1.6",
-    "sass": "1.109.0",
+    "sass": "2.3.0",
     "size-limit": "14.3.0",
     "steamroll": "1.0.0",
     "stylelint": "18.3.0",
