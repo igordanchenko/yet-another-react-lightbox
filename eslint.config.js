@@ -36,8 +36,4 @@ export default defineConfig(
       ...eslintPluginReactHooks.configs.recommended.rules,
     },
   },
-  {
-    files: ["fixup-dist.js"],
-    languageOptions: { globals: globals.node },
-  },
 );

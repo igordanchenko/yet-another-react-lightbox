@@ -1,3 +1,5 @@
+"use client";
+
 import { Lightbox } from "./Lightbox.js";
 
 export * from "./consts.js";
