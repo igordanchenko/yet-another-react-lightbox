@@ -3,9 +3,9 @@ import { defineConfig } from "vitest/config";
 export default defineConfig({
   test: {
     globals: true,
-    dir: "test/unit",
+    dir: "test",
     environment: "jsdom",
-    setupFiles: "./test/unit/setup.ts",
+    setupFiles: "./test/vitest.setup.ts",
     coverage: {
       enabled: true,
       include: ["src/**/**.{ts,tsx}"],

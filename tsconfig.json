@@ -12,5 +12,5 @@
     "forceConsistentCasingInFileNames": true,
     "types": ["vitest/globals"]
   },
-  "exclude": ["dev", "dist", "test/types"]
+  "exclude": ["dev", "dist", "test/package"]
 }

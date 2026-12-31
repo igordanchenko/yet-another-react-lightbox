@@ -38,6 +38,12 @@ jobs:
       - name: Test
         run: npm run test
 
+      - name: Test build output
+        run: npm run test:dist
+
+      - name: Test package
+        run: npm run test:package
+
       - name: Lint
         run: npm run lint
 

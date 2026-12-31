@@ -62,6 +62,14 @@ npm run dev
 npm run test
 ```
 
+To test the build output and the packed library, run:
+
+```shell
+npm run build
+npm run test:dist
+npm run test:package
+```
+
 8. Commit and push to your fork (make sure your commit message conforms to the
    [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/)):
 

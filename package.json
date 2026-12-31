@@ -139,15 +139,15 @@
     "lint": "npm-run-all lint:*",
     "lint:js": "eslint",
     "lint:css": "stylelint \"src/**/*.scss\"",
-    "test": "npm-run-all test:unit test:types",
+    "test": "vitest run",
+    "test:dist": "vitest run --config vitest.dist.config.ts",
+    "test:package": "node --test test/package/package.mjs",
     "test:ui": "vitest --ui",
-    "test:unit": "vitest run --coverage",
-    "test:types": "node test/types",
     "dev": "vite --config dev/vite.config.ts",
     "dev:build": "vite build --config dev/vite.config.ts",
     "dev:preview": "vite preview --config dev/vite.config.ts",
     "size": "size-limit",
-    "ci": "npm-run-all build test lint size"
+    "ci": "npm-run-all build test test:dist test:package lint size"
   },
   "peerDependencies": {
     "@types/react": "^16 || ^17 || ^18 || ^19",
@@ -184,7 +184,6 @@
     "eslint-plugin-jsx-a11y": "6.10.2",
     "eslint-plugin-react": "7.37.5",
     "eslint-plugin-react-hooks": "5.2.0",
-    "fs-extra": "11.4.1",
     "globals": "17.15.1",
     "husky": "9.1.7",
     "jsdom": "31.3.0",
