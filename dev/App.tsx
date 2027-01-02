@@ -12,10 +12,10 @@ import Thumbnails from "../src/plugins/thumbnails";
 import Video from "../src/plugins/video";
 import Zoom from "../src/plugins/zoom";
 
-import "../src/styles.scss";
-import "../src/plugins/counter/counter.scss";
-import "../src/plugins/captions/captions.scss";
-import "../src/plugins/thumbnails/thumbnails.scss";
+import "../src/styles.css";
+import "../src/plugins/counter/counter.css";
+import "../src/plugins/captions/captions.css";
+import "../src/plugins/thumbnails/thumbnails.css";
 
 import slides from "./slides";
 

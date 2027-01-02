@@ -1,22 +1,21 @@
 /** @type {import("stylelint").Config} */
 export default {
-  extends: ["stylelint-config-recommended-scss"],
+  extends: ["stylelint-config-recommended"],
+  // Only the library styles ship
+  ignoreFiles: ["dev/**"],
   plugins: ["stylelint-plugin-use-baseline"],
   rules: {
-    // Conflicts with oxfmt's line breaks in long calc() expressions
-    "scss/operator-no-newline-after": null,
+    // :hover and :disabled styles rely on the source order, and sorting by specificity would break them
+    "no-descending-specificity": null,
     // Keep in sync with the Baseline year in .browserslistrc
     "plugin/use-baseline": [
       true,
       {
         available: 2022,
-        // Sass constructs compiled away before the CSS ships
-        ignoreSelectors: ["nesting"],
-        ignoreAtRules: ["function"],
         ignoreProperties: {
           // Baseline 2023 covers outlines following border-radius; "none" works everywhere
           outline: ["none"],
-          // autoprefixer adds the -webkit- prefix Safari needs
+          // lightningcss adds the -webkit- prefix Safari needs
           hyphens: [/./],
           "user-select": [/./],
           // progressive enhancement; the lightbox works without it
