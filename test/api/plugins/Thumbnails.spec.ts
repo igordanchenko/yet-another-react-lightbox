@@ -22,12 +22,18 @@ function queryThumbnails(withImage = true) {
     .filter((el) => el.classList.contains("yarl__thumbnails_thumbnail"));
 }
 
+function findThumbnail(image: string) {
+  return queryThumbnails().find((el) => Boolean(el.querySelector(`img[src='${image}']`)));
+}
+
 function clickThumbnail(image: string) {
   act(() => {
-    queryThumbnails()
-      .find((el) => Boolean(el.querySelector(`img[src='${image}']`)))!
-      .click();
+    findThumbnail(image)!.click();
   });
+}
+
+function expectThumbnail(image: string) {
+  expect(findThumbnail(image)).toBeDefined();
 }
 
 function expectThumbnails(visible = true) {
@@ -114,6 +120,7 @@ describe("Thumbnails", () => {
       slides: [{ type: "video", poster: "poster", sources: [{ src: "video", type: "video/mp4" }] }],
       plugins: [Thumbnails, Video],
     });
+    expectThumbnail("poster");
     clickThumbnail("poster");
   });
 
@@ -125,6 +132,7 @@ describe("Thumbnails", () => {
 
   it("supports custom thumbnails", () => {
     renderLightbox({ render: { thumbnail: () => React.createElement("img", { src: "custom" }) } });
+    expectThumbnail("custom");
     clickThumbnail("custom");
   });
 

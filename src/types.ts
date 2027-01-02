@@ -418,6 +418,7 @@ export type Label = keyof Labels;
 /** Toolbar settings */
 export interface ToolbarSettings {
   /** buttons to render in the toolbar */
+  // oxlint-disable-next-line typescript/no-redundant-type-constituents -- documents the built-in keys
   buttons: readonly (ToolbarButtonKey | React.ReactNode)[];
 }
 

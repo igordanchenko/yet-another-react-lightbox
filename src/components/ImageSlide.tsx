@@ -58,7 +58,7 @@ export function ImageSlide({
   }, [offset, status, publish]);
 
   const handleLoading = useEventCallback((img: HTMLImageElement) => {
-    ("decode" in img ? img.decode() : Promise.resolve())
+    void ("decode" in img ? img.decode() : Promise.resolve())
       .catch(() => {})
       .then(() => {
         if (!img.parentNode) {

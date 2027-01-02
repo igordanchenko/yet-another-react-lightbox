@@ -1,8 +1,11 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["oxc", "unicorn", "typescript", "react", "jsx-a11y"],
+  "plugins": ["oxc", "unicorn", "typescript", "react", "jsx-a11y", "vitest"],
   "categories": {
     "correctness": "error"
+  },
+  "options": {
+    "typeAware": true
   },
   "rules": {
     "no-console": "error",
@@ -22,6 +25,22 @@
     "react/refs": "off",
     "react/immutability": "off",
     "react/set-state-in-effect": "off",
-    "react/preserve-manual-memoization": "off"
-  }
+    "react/preserve-manual-memoization": "off",
+    "vitest/expect-expect": [
+      "error",
+      {
+        "assertFunctionNames": ["expect*", "test*"]
+      }
+    ],
+    "vitest/require-mock-type-parameters": "off",
+    "vitest/valid-expect": ["error", { "maxArgs": 2 }]
+  },
+  "overrides": [
+    {
+      "files": ["test/**"],
+      "rules": {
+        "typescript/unbound-method": "off"
+      }
+    }
+  ]
 }

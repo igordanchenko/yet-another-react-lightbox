@@ -152,7 +152,7 @@ export function addToolbarButton(toolbar: ToolbarSettings, key: string, button: 
 
   if (index >= 0) {
     const result = [...buttons];
-    result.splice(index, 1, buttonWithKey);
+    result[index] = buttonWithKey;
     return { buttons: result, ...restToolbar };
   }
 

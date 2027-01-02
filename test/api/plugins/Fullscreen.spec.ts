@@ -172,7 +172,7 @@ describe("Fullscreen", () => {
     });
   });
 
-  it("it handles requestFullscreen rejection", () => {
+  it("handles requestFullscreen rejection", () => {
     [
       () => Promise.reject(),
       () => {
@@ -188,7 +188,7 @@ describe("Fullscreen", () => {
     });
   });
 
-  it("it handles exitFullscreen rejection", () => {
+  it("handles exitFullscreen rejection", () => {
     [
       () => Promise.reject(),
       () => {

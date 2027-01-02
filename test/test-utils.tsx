@@ -34,6 +34,12 @@ export function clickButton(name: string) {
   });
 }
 
+export function runAllTimers() {
+  act(() => {
+    vi.runAllTimers();
+  });
+}
+
 export function queryButton(name: string) {
   return screen.queryByRole("button", { name });
 }

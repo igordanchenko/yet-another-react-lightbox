@@ -62,7 +62,7 @@ describe("Captions", () => {
     expect(buttonCaptions).toHaveBeenCalled();
   });
 
-  it("supports multiline descriptions ", () => {
+  it("supports multiline descriptions", () => {
     renderLightbox({
       slides: [
         {

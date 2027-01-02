@@ -5,7 +5,7 @@ import { vi } from "vitest";
 import type { LightboxExternalProps, SlideshowRef } from "../../../src";
 import { isImageSlide } from "../../../src";
 import { Slideshow } from "../../../src/plugins";
-import { expectToContainButton, lightbox } from "../../test-utils";
+import { expectToContainButton, lightbox, runAllTimers } from "../../test-utils";
 
 function renderLightbox(props?: LightboxExternalProps) {
   return render(
@@ -69,7 +69,7 @@ describe("Slideshow", () => {
     });
 
     for (let i = 0; i < 10; i += 1) {
-      act(vi.runAllTimers);
+      runAllTimers();
     }
 
     expect(view).toHaveBeenCalledTimes(4);

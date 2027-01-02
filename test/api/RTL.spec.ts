@@ -2,7 +2,7 @@ import { act, fireEvent, render } from "@testing-library/react";
 import * as React from "react";
 
 import { Inline } from "../../src/plugins";
-import { expectCurrentImageToBe, lightbox } from "../test-utils";
+import { expectCurrentImageToBe, lightbox, runAllTimers } from "../test-utils";
 
 const slides = [{ src: "image1" }, { src: "image2" }, { src: "image3" }];
 
@@ -14,14 +14,14 @@ function pressArrowLeft() {
   act(() => {
     fireEvent.keyDown(getContainer(), { key: "ArrowLeft" });
   });
-  act(vi.runAllTimers);
+  runAllTimers();
 }
 
 function pressArrowRight() {
   act(() => {
     fireEvent.keyDown(getContainer(), { key: "ArrowRight" });
   });
-  act(vi.runAllTimers);
+  runAllTimers();
 }
 
 function renderLightbox(props?: Parameters<typeof lightbox>[0]) {

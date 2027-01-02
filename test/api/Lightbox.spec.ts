@@ -7,6 +7,7 @@ import {
   lightbox,
   expectLightboxToBeOpen,
   expectLightboxToBeClosed,
+  runAllTimers,
 } from "../test-utils";
 
 const fireWheelEvent = (element: Element, options: { deltaX?: number; deltaY?: number; ctrlKey?: boolean }) => {
@@ -85,20 +86,20 @@ describe("Lightbox", () => {
     fireWheelEvent(slide, { ctrlKey: true });
     fireWheelEvent(slide, { deltaX: 100, deltaY: 200 });
     fireWheelEvent(slide, { deltaX: 500, deltaY: 1000 });
-    act(vi.runAllTimers);
+    runAllTimers();
     expectCurrentImageToBe("image1");
 
     // invalid swipe
     fireWheelEvent(slide, { deltaX: -100 });
     fireWheelEvent(slide, { deltaX: -1000 });
     fireWheelEvent(slide, { deltaX: -1000 });
-    act(vi.runAllTimers);
+    runAllTimers();
     expectCurrentImageToBe("image1");
 
     // insufficient swipe
     fireWheelEvent(slide, { deltaX: 50 });
     fireWheelEvent(slide, { deltaX: 100 });
-    act(vi.runAllTimers);
+    runAllTimers();
     expectCurrentImageToBe("image1");
 
     // valid swipe
@@ -108,7 +109,7 @@ describe("Lightbox", () => {
     fireWheelEvent(slide, { deltaX: 100 });
     fireWheelEvent(slide, { deltaX: 300 });
     fireWheelEvent(slide, { deltaX: 100 });
-    act(vi.runAllTimers);
+    runAllTimers();
     expectCurrentImageToBe("image2");
 
     vi.useRealTimers();
