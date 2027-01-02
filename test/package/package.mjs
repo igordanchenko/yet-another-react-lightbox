@@ -1,6 +1,7 @@
 // Packs the library, installs the tarball into a temporary project, and checks it as a consumer would.
 // Requires `npm run build`.
 
+import assert from "node:assert/strict";
 import { exec, execFile } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { cp, mkdir, mkdtemp, readdir, realpath, rm, symlink, writeFile } from "node:fs/promises";
@@ -15,7 +16,7 @@ const root = fileURLToPath(new URL("../..", import.meta.url));
 const tsc = path.join(root, "node_modules/typescript/bin/tsc");
 const library = "node_modules/yet-another-react-lightbox";
 
-const { exports } = JSON.parse(readFileSync(path.join(root, "package.json"), "utf8"));
+const { exports, typesVersions } = JSON.parse(readFileSync(path.join(root, "package.json"), "utf8"));
 
 // several entries can share the same declarations, and stylesheets have none
 const declarations = new Set(
@@ -84,9 +85,15 @@ describe("package", { concurrency: availableParallelism() }, () => {
   test("types: nodenext resolution", () =>
     runNode(tsc, "-p", ".", "--module", "nodenext", "--moduleResolution", "nodenext"));
 
-  // resolves the entries through `typesVersions`
-  test("types: node10 resolution", () =>
-    runNode(tsc, "-p", ".", "--moduleResolution", "node10", "--ignoreDeprecations", "6.0"));
+  // TypeScript 7 cannot run the `node10` resolution, so compare the maps instead
+  test("types: typesVersions matches exports", () => {
+    const expected = Object.fromEntries(
+      Object.entries(exports)
+        .filter(([, { types }]) => types)
+        .map(([entry, { types }]) => [entry === "." ? "*" : entry.slice(2), [types.slice(2)]]),
+    );
+    assert.deepEqual(typesVersions, { "*": expected });
+  });
 
   // Each file gets its own program: TypeScript can omit errors in a module augmentation when several plugins are
   // checked together.
