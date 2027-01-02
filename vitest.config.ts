@@ -5,6 +5,8 @@ export default defineConfig({
     globals: true,
     dir: "test",
     environment: "jsdom",
+    pool: "vmThreads",
+    maxWorkers: 4,
     setupFiles: "./test/vitest.setup.ts",
     coverage: {
       enabled: true,
