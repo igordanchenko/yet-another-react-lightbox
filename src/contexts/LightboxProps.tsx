@@ -1,7 +1,7 @@
 import * as React from "react";
 
-import { ComponentProps } from "../types.js";
-import { makeUseContext } from "../utils.js";
+import { ComponentProps } from "../types";
+import { makeUseContext } from "../utils";
 
 export type LightboxPropsContextType = Omit<ComponentProps, "children">;
 

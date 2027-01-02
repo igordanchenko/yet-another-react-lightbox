@@ -1,7 +1,7 @@
 import * as React from "react";
 
-import { ControllerSettings } from "../../types.js";
-import { useEventCallback } from "../../hooks/useEventCallback.js";
+import { ControllerSettings } from "../../types";
+import { useEventCallback } from "../../hooks/useEventCallback";
 
 /**
  * Prevent default effects of the wheel events:

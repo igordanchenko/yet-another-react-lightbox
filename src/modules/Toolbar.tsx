@@ -1,13 +1,13 @@
 import * as React from "react";
 
-import { ComponentProps } from "../types.js";
-import { createModule } from "../config.js";
-import { useLayoutEffect } from "../hooks/index.js";
-import { composePrefix, cssClass } from "../utils.js";
-import { CloseIcon, IconButton } from "../components/index.js";
-import { useContainerRect } from "../hooks/useContainerRect.js";
-import { useController } from "./Controller/index.js";
-import { ACTION_CLOSE, MODULE_TOOLBAR } from "../consts.js";
+import { ComponentProps } from "../types";
+import { createModule } from "../config";
+import { useLayoutEffect } from "../hooks";
+import { composePrefix, cssClass } from "../utils";
+import { CloseIcon, IconButton } from "../components";
+import { useContainerRect } from "../hooks/useContainerRect";
+import { useController } from "./Controller";
+import { ACTION_CLOSE, MODULE_TOOLBAR } from "../consts";
 
 function cssPrefix(value?: string) {
   return composePrefix(MODULE_TOOLBAR, value);

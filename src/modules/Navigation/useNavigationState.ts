@@ -1,4 +1,4 @@
-import { useLightboxProps, useLightboxState } from "../../contexts/index.js";
+import { useLightboxProps, useLightboxState } from "../../contexts";
 
 export function useNavigationState() {
   const { carousel } = useLightboxProps();

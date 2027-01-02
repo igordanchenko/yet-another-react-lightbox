@@ -7,10 +7,10 @@ import {
   PLUGIN_FULLSCREEN,
   PLUGIN_THUMBNAILS,
   PluginProps,
-} from "../../index.js";
-import { resolveThumbnailsProps } from "./props.js";
-import { ThumbnailsContextProvider } from "./ThumbnailsContext.js";
-import { ThumbnailsButton } from "./ThumbnailsButton.js";
+} from "../..";
+import { resolveThumbnailsProps } from "./props";
+import { ThumbnailsContextProvider } from "./ThumbnailsContext";
+import { ThumbnailsButton } from "./ThumbnailsButton";
 
 /** Thumbnails plugin */
 export function Thumbnails({ augment, contains, append, addParent }: PluginProps) {

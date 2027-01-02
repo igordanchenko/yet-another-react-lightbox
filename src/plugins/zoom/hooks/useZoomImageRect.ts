@@ -7,9 +7,9 @@ import {
   useLightboxProps,
   useLightboxState,
   useSlideRotation,
-} from "../../../index.js";
-import { defaultZoomProps } from "../props.js";
-import { useZoomProps } from "./useZoomProps.js";
+} from "../../..";
+import { defaultZoomProps } from "../props";
+import { useZoomProps } from "./useZoomProps";
 
 function resolveMaxZoom(maxZoom: number | ((slide: Slide) => number | undefined), slide: Slide) {
   const resolved = typeof maxZoom === "function" ? (maxZoom(slide) ?? defaultZoomProps.maxZoom) : maxZoom;

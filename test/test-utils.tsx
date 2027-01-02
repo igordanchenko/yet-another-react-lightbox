@@ -2,7 +2,7 @@ import * as React from "react";
 import { act, screen } from "@testing-library/react";
 import { vi } from "vitest";
 
-import Lightbox from "../src/index.js";
+import Lightbox from "../src";
 
 function lightboxRoot() {
   return document.querySelector(".yarl__root");

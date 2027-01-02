@@ -16,9 +16,9 @@ import {
   useLightboxProps,
   useLightboxState,
   useSlideRotation,
-} from "../../index.js";
-import { useZoom } from "./ZoomController.js";
-import { isResponsiveImageSlide, ResponsiveImage } from "./ResponsiveImage.js";
+} from "../..";
+import { useZoom } from "./ZoomController";
+import { isResponsiveImageSlide, ResponsiveImage } from "./ResponsiveImage";
 
 // using the non-augmented `render` here
 export type ZoomWrapperProps = Pick<LightboxProps, "render"> & RenderSlideProps;

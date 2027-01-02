@@ -1,12 +1,5 @@
-import {
-  ACTION_CLOSE,
-  createModule,
-  MODULE_NO_SCROLL,
-  MODULE_PORTAL,
-  PLUGIN_INLINE,
-  PluginProps,
-} from "../../index.js";
-import { InlineContainer } from "./InlineContainer.js";
+import { ACTION_CLOSE, createModule, MODULE_NO_SCROLL, MODULE_PORTAL, PLUGIN_INLINE, PluginProps } from "../..";
+import { InlineContainer } from "./InlineContainer";
 
 /** Inline plugin */
 export function Inline({ augment, replace, remove }: PluginProps) {

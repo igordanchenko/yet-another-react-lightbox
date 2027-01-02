@@ -6,9 +6,9 @@ import {
   EVENT_ON_POINTER_LEAVE,
   EVENT_ON_POINTER_MOVE,
   EVENT_ON_POINTER_UP,
-} from "../consts.js";
-import { cleanup } from "../utils.js";
-import { UseSensors } from "./useSensors.js";
+} from "../consts";
+import { cleanup } from "../utils";
+import { UseSensors } from "./useSensors";
 
 export function usePointerEvents<T extends Element = Element>(
   subscribeSensors: UseSensors<T>["subscribeSensors"],

@@ -1,23 +1,23 @@
 import * as React from "react";
 
-import Lightbox from "../src/index.js";
-import Counter from "../src/plugins/counter/index.js";
-import Captions from "../src/plugins/captions/index.js";
-import Download from "../src/plugins/download/index.js";
-import Fullscreen from "../src/plugins/fullscreen/index.js";
-import Rotate from "../src/plugins/rotate/index.js";
-import Share from "../src/plugins/share/index.js";
-import Slideshow from "../src/plugins/slideshow/index.js";
-import Thumbnails from "../src/plugins/thumbnails/index.js";
-import Video from "../src/plugins/video/index.js";
-import Zoom from "../src/plugins/zoom/index.js";
+import Lightbox from "../src";
+import Counter from "../src/plugins/counter";
+import Captions from "../src/plugins/captions";
+import Download from "../src/plugins/download";
+import Fullscreen from "../src/plugins/fullscreen";
+import Rotate from "../src/plugins/rotate";
+import Share from "../src/plugins/share";
+import Slideshow from "../src/plugins/slideshow";
+import Thumbnails from "../src/plugins/thumbnails";
+import Video from "../src/plugins/video";
+import Zoom from "../src/plugins/zoom";
 
 import "../src/styles.scss";
 import "../src/plugins/counter/counter.scss";
 import "../src/plugins/captions/captions.scss";
 import "../src/plugins/thumbnails/thumbnails.scss";
 
-import slides from "./slides.js";
+import slides from "./slides";
 
 export default function App() {
   const [open, setOpen] = React.useState(false);

@@ -1,10 +1,10 @@
 import * as React from "react";
 
-import { PLUGIN_CAPTIONS } from "../../index.js";
+import { PLUGIN_CAPTIONS } from "../..";
 
-import { Captions } from "./Captions.js";
+import { Captions } from "./Captions";
 
-declare module "../../types.js" {
+declare module "../../types" {
   // noinspection JSUnusedGlobalSymbols
   interface GenericSlide {
     /** slide title */

@@ -1,7 +1,7 @@
 import * as React from "react";
 
-import { createIcon, IconButton, useController, useLightboxProps } from "../../index.js";
-import { useRotate } from "./RotateContext.js";
+import { createIcon, IconButton, useController, useLightboxProps } from "../..";
+import { useRotate } from "./RotateContext";
 
 const RotateClockwiseIcon = createIcon(
   "RotateClockwise",

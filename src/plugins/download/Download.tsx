@@ -1,8 +1,8 @@
 import * as React from "react";
 
-import { addToolbarButton, PLUGIN_DOWNLOAD, PluginProps } from "../../index.js";
-import { resolveDownloadProps } from "./props.js";
-import { DownloadButton } from "./DownloadButton.js";
+import { addToolbarButton, PLUGIN_DOWNLOAD, PluginProps } from "../..";
+import { resolveDownloadProps } from "./props";
+import { DownloadButton } from "./DownloadButton";
 
 export function Download({ augment }: PluginProps) {
   augment(({ toolbar, download, ...restProps }) => ({

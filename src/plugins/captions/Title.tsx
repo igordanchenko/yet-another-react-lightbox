@@ -1,8 +1,8 @@
 import * as React from "react";
 
-import { clsx, cssVar, Slide, useController, useLightboxProps } from "../../index.js";
-import { cssPrefix } from "./utils.js";
-import { useCaptions } from "./CaptionsContext.js";
+import { clsx, cssVar, Slide, useController, useLightboxProps } from "../..";
+import { cssPrefix } from "./utils";
+import { useCaptions } from "./CaptionsContext";
 
 export type TitleProps = Pick<Slide, "title">;
 

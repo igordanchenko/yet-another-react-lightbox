@@ -1,9 +1,9 @@
 import * as React from "react";
 
-import { useLightboxProps } from "../../index.js";
-import { useRotateProps } from "./props.js";
-import { RotateButton } from "./RotateButton.js";
-import { useRotate } from "./RotateContext.js";
+import { useLightboxProps } from "../..";
+import { useRotateProps } from "./props";
+import { RotateButton } from "./RotateButton";
+import { useRotate } from "./RotateContext";
 
 export function RotateToolbarControl() {
   const { render } = useLightboxProps();

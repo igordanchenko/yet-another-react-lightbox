@@ -2,9 +2,9 @@ import * as React from "react";
 import { act, render, screen } from "@testing-library/react";
 import { vi } from "vitest";
 
-import { lightbox } from "../../test-utils.js";
-import { Captions } from "../../../src/plugins/index.js";
-import { CaptionsRef, LightboxExternalProps } from "../../../src/index.js";
+import { lightbox } from "../../test-utils";
+import { Captions } from "../../../src/plugins";
+import { CaptionsRef, LightboxExternalProps } from "../../../src";
 
 function renderLightbox(props?: LightboxExternalProps) {
   const slides = [

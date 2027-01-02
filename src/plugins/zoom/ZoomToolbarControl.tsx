@@ -1,8 +1,8 @@
 import * as React from "react";
 
-import { useLightboxProps } from "../../index.js";
-import ZoomButtonsGroup from "./ZoomButtonsGroup.js";
-import { useZoom } from "./ZoomController.js";
+import { useLightboxProps } from "../..";
+import ZoomButtonsGroup from "./ZoomButtonsGroup";
+import { useZoom } from "./ZoomController";
 
 export function ZoomToolbarControl() {
   const { render } = useLightboxProps();

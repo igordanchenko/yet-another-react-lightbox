@@ -1,8 +1,8 @@
 import * as React from "react";
 
-import { createIcon, IconButton, isImageSlide, useLightboxProps, useLightboxState } from "../../index.js";
-import { resolveShareProps } from "./props.js";
-import { isShareSupported } from "./utils.js";
+import { createIcon, IconButton, isImageSlide, useLightboxProps, useLightboxState } from "../..";
+import { resolveShareProps } from "./props";
+import { isShareSupported } from "./utils";
 
 const ShareIcon = createIcon(
   "ShareIcon",

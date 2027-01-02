@@ -2,9 +2,9 @@ import * as React from "react";
 import { render, screen } from "@testing-library/react";
 import { vi } from "vitest";
 
-import { lightbox, expectLightboxToBeOpen } from "../../test-utils.js";
-import { Inline } from "../../../src/plugins/index.js";
-import { ControllerRef, LightboxExternalProps } from "../../../src/index.js";
+import { lightbox, expectLightboxToBeOpen } from "../../test-utils";
+import { Inline } from "../../../src/plugins";
+import { ControllerRef, LightboxExternalProps } from "../../../src";
 
 function renderLightbox(props?: LightboxExternalProps) {
   return render(lightbox({ plugins: [Inline], ...props }));

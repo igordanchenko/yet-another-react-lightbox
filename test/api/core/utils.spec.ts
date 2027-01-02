@@ -11,7 +11,7 @@ import {
   makeUseContext,
   normalizeRotation,
   translateLabel,
-} from "../../../src/index.js";
+} from "../../../src";
 
 describe("utils", () => {
   describe("cslx", () => {

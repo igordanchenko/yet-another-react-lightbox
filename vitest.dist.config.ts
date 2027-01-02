@@ -7,12 +7,8 @@ export default mergeConfig(
   baseConfig,
   defineConfig({
     resolve: {
-      // goes through `exports` in package.json
-      alias: [
-        { find: /^(?:\.\.\/)+src(\/.+)?\/index\.js$/, replacement: "yet-another-react-lightbox$1" },
-        // internal modules must not resolve, otherwise the specs would silently test the sources
-        { find: /^(?:\.\.\/)+src(?=\/)/, replacement: "yet-another-react-lightbox" },
-      ],
+      // goes through `exports` in package.json, so internal modules do not resolve
+      alias: [{ find: /^(?:\.\.\/)+src(?=\/|$)/, replacement: "yet-another-react-lightbox" }],
     },
     test: {
       dir: "test/api",

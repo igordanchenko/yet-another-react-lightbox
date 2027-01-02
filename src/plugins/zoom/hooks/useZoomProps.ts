@@ -1,5 +1,5 @@
-import { useLightboxProps } from "../../../index.js";
-import { resolveZoomProps } from "../props.js";
+import { useLightboxProps } from "../../..";
+import { resolveZoomProps } from "../props";
 
 export function useZoomProps() {
   const { zoom } = useLightboxProps();

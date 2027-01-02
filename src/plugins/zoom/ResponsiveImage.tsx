@@ -10,7 +10,7 @@ import {
   UNKNOWN_ACTION_TYPE,
   useEventCallback,
   useLayoutEffect,
-} from "../../index.js";
+} from "../..";
 
 export type ResponsiveImageSlide = Omit<SlideImage, "srcSet"> & {
   srcSet: readonly [ImageSource, ...ImageSource[]];

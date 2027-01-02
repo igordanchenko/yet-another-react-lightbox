@@ -1,4 +1,4 @@
-import { composePrefix, PLUGIN_THUMBNAILS } from "../../index.js";
+import { composePrefix, PLUGIN_THUMBNAILS } from "../..";
 
 export const cssPrefix = (value?: string) => composePrefix(PLUGIN_THUMBNAILS, value);
 

@@ -1,7 +1,7 @@
 import { renderHook, waitFor } from "@testing-library/react";
 import { vi } from "vitest";
 
-import { TimeoutsProvider, useThrottle } from "../../../src/index.js";
+import { TimeoutsProvider, useThrottle } from "../../../src";
 
 describe("useThrottle", () => {
   it("passes the arguments through to the callback", async () => {

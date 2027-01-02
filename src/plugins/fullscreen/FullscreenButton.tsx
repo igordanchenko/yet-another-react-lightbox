@@ -1,7 +1,7 @@
 import * as React from "react";
 
-import { createIcon, IconButton, useLightboxProps } from "../../index.js";
-import { useFullscreen } from "./FullscreenContext.js";
+import { createIcon, IconButton, useLightboxProps } from "../..";
+import { useFullscreen } from "./FullscreenContext";
 
 const EnterFullscreenIcon = createIcon(
   "EnterFullscreen",

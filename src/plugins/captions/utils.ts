@@ -1,3 +1,3 @@
-import { cssClass } from "../../index.js";
+import { cssClass } from "../..";
 
 export const cssPrefix = (className: string) => cssClass(`slide_${className}`);

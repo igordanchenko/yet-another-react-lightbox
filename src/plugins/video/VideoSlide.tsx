@@ -16,9 +16,9 @@ import {
   useEventCallback,
   useEvents,
   useLightboxProps,
-} from "../../index.js";
-import { useVideoProps } from "./props.js";
-import { isChromium, isWebKit } from "./utils.js";
+} from "../..";
+import { useVideoProps } from "./props";
+import { isChromium, isWebKit } from "./utils";
 
 export type VideoSlideProps = {
   slide: SlideVideo;

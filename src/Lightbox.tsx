@@ -1,16 +1,16 @@
 import * as React from "react";
 
-import { AnimationSettings, ComponentProps, LightboxExternalProps, Node } from "./types.js";
-import { parseInt } from "./utils.js";
-import { LightboxDefaultProps } from "./props.js";
-import { createNode, withPlugins } from "./config.js";
+import { AnimationSettings, ComponentProps, LightboxExternalProps, Node } from "./types";
+import { parseInt } from "./utils";
+import { LightboxDefaultProps } from "./props";
+import { createNode, withPlugins } from "./config";
 import {
   A11yContextProvider,
   EventsProvider,
   LightboxPropsProvider,
   LightboxStateProvider,
   TimeoutsProvider,
-} from "./contexts/index.js";
+} from "./contexts";
 import {
   CarouselModule,
   ControllerModule,
@@ -19,7 +19,7 @@ import {
   PortalModule,
   RootModule,
   ToolbarModule,
-} from "./modules/index.js";
+} from "./modules";
 
 function renderNode(node: Node, props: ComponentProps): React.ReactElement {
   return React.createElement(

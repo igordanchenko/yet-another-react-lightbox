@@ -1,11 +1,11 @@
 import * as React from "react";
 
-import { ControllerSettings } from "../../types.js";
-import { UseSensors } from "../../hooks/useSensors.js";
-import { useEventCallback } from "../../hooks/useEventCallback.js";
-import { usePointerEvents } from "../../hooks/usePointerEvents.js";
-import { cssClass } from "../../utils.js";
-import { CLASS_SLIDE, CLASS_SLIDE_WRAPPER } from "../../consts.js";
+import { ControllerSettings } from "../../types";
+import { UseSensors } from "../../hooks/useSensors";
+import { useEventCallback } from "../../hooks/useEventCallback";
+import { usePointerEvents } from "../../hooks/usePointerEvents";
+import { cssClass } from "../../utils";
+import { CLASS_SLIDE, CLASS_SLIDE_WRAPPER } from "../../consts";
 
 enum Gesture {
   NONE,

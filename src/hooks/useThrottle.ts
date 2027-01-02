@@ -1,7 +1,7 @@
 import * as React from "react";
 
-import { useDelay } from "./useDelay.js";
-import { useEventCallback } from "./useEventCallback.js";
+import { useDelay } from "./useDelay";
+import { useEventCallback } from "./useEventCallback";
 
 export function useThrottle(callback: (...args: unknown[]) => void, delay: number) {
   const lastCallbackTime = React.useRef(0);

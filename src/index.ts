@@ -1,18 +1,18 @@
 "use client";
 
-import { Lightbox } from "./Lightbox.js";
+import { Lightbox } from "./Lightbox";
 
-export * from "./consts.js";
-export * from "./types.js";
-export * from "./props.js";
-export * from "./utils.js";
-export * from "./config.js";
+export * from "./consts";
+export * from "./types";
+export * from "./props";
+export * from "./utils";
+export * from "./config";
 
-export * from "./hooks/index.js";
-export * from "./contexts/index.js";
-export * from "./components/index.js";
-export * from "./modules/index.js";
+export * from "./hooks";
+export * from "./contexts";
+export * from "./components";
+export * from "./modules";
 
-export * from "./Lightbox.js";
+export * from "./Lightbox";
 
 export default Lightbox;

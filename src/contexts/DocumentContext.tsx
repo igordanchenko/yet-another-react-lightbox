@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { makeUseContext } from "../utils.js";
+import { makeUseContext } from "../utils";
 
 export type DocumentContextType = {
   getOwnerDocument: (node?: Node | null) => Document;

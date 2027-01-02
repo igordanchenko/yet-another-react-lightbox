@@ -1,7 +1,7 @@
 import * as React from "react";
 
-import { createIcon, IconButton, useController, useLightboxProps, useLoseFocus } from "../../index.js";
-import { useSlideshow } from "./SlideshowContext.js";
+import { createIcon, IconButton, useController, useLightboxProps, useLoseFocus } from "../..";
+import { useSlideshow } from "./SlideshowContext";
 
 const PlayIcon = createIcon("Play", <path d="M8 5v14l11-7z" />);
 

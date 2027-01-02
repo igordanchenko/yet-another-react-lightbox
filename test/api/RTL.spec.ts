@@ -1,8 +1,8 @@
 import * as React from "react";
 import { act, fireEvent, render } from "@testing-library/react";
 
-import { expectCurrentImageToBe, lightbox } from "../test-utils.js";
-import { Inline } from "../../src/plugins/index.js";
+import { expectCurrentImageToBe, lightbox } from "../test-utils";
+import { Inline } from "../../src/plugins";
 
 const slides = [{ src: "image1" }, { src: "image2" }, { src: "image3" }];
 

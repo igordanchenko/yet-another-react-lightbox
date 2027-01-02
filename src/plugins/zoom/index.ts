@@ -1,9 +1,9 @@
 import * as React from "react";
 
-import { PLUGIN_ZOOM } from "../../index.js";
-import { Zoom } from "./Zoom.js";
+import { PLUGIN_ZOOM } from "../..";
+import { Zoom } from "./Zoom";
 
-declare module "../../types.js" {
+declare module "../../types" {
   interface LightboxProps {
     /** Zoom plugin settings */
     zoom?: {

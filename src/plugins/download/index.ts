@@ -1,7 +1,7 @@
-import { PLUGIN_DOWNLOAD } from "../../index.js";
-import { Download } from "./Download.js";
+import { PLUGIN_DOWNLOAD } from "../..";
+import { Download } from "./Download";
 
-declare module "../../types.js" {
+declare module "../../types" {
   interface GenericSlide {
     /** @deprecated - use `download` instead */
     downloadUrl?: string;

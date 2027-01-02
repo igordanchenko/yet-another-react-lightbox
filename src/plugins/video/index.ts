@@ -1,6 +1,6 @@
-import { Video } from "./Video.js";
+import { Video } from "./Video";
 
-declare module "../../types.js" {
+declare module "../../types" {
   // noinspection JSUnusedGlobalSymbols
   interface SlideTypes {
     /** video slide type */

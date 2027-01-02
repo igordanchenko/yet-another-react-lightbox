@@ -1,8 +1,8 @@
 import * as React from "react";
 
-import { clsx, cssClass } from "../utils.js";
-import { useEventCallback, useForkRef } from "../hooks/index.js";
-import { DocumentContextProvider, RTLContextProvider, useA11yContext } from "../contexts/index.js";
+import { clsx, cssClass } from "../utils";
+import { useEventCallback, useForkRef } from "../hooks";
+import { DocumentContextProvider, RTLContextProvider, useA11yContext } from "../contexts";
 
 export const LightboxRoot = React.forwardRef<HTMLDivElement, React.ComponentProps<"div">>(function LightboxRoot(
   { className, children, onFocus, onBlur, ...rest },

@@ -7,7 +7,7 @@ import {
   lightbox,
   expectLightboxToBeOpen,
   expectLightboxToBeClosed,
-} from "../test-utils.js";
+} from "../test-utils";
 
 const fireWheelEvent = (element: Element, options: { deltaX?: number; deltaY?: number; ctrlKey?: boolean }) => {
   // noinspection TypeScriptValidateJSTypes

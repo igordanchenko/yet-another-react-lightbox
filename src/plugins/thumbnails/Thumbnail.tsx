@@ -18,9 +18,9 @@ import {
   useLightboxProps,
   useLightboxState,
   useSlideRotation,
-} from "../../index.js";
-import { cssThumbnailPrefix } from "./utils.js";
-import { useThumbnailsProps } from "./props.js";
+} from "../..";
+import { cssThumbnailPrefix } from "./utils";
+import { useThumbnailsProps } from "./props";
 
 const VideoThumbnailIcon = createIcon(
   "VideoThumbnail",

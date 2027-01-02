@@ -1,14 +1,14 @@
 import * as React from "react";
 
-import { ComponentProps, Label, RenderFunction } from "../../types.js";
-import { createModule } from "../../config.js";
-import { useLoseFocus } from "../../hooks/index.js";
-import { cssClass } from "../../utils.js";
-import { IconButton, NextIcon, PreviousIcon } from "../../components/index.js";
-import { useController } from "../Controller/index.js";
-import { ACTION_NEXT, ACTION_PREV, MODULE_NAVIGATION } from "../../consts.js";
-import { useNavigationState } from "./useNavigationState.js";
-import { useKeyboardNavigation } from "./useKeyboardNavigation.js";
+import { ComponentProps, Label, RenderFunction } from "../../types";
+import { createModule } from "../../config";
+import { useLoseFocus } from "../../hooks";
+import { cssClass } from "../../utils";
+import { IconButton, NextIcon, PreviousIcon } from "../../components";
+import { useController } from "../Controller";
+import { ACTION_NEXT, ACTION_PREV, MODULE_NAVIGATION } from "../../consts";
+import { useNavigationState } from "./useNavigationState";
+import { useKeyboardNavigation } from "./useKeyboardNavigation";
 
 export type NavigationButtonProps = {
   label: Label;

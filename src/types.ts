@@ -9,7 +9,7 @@ import {
   ACTIVE_SLIDE_ERROR,
   ACTIVE_SLIDE_LOADING,
   ACTIVE_SLIDE_PLAYING,
-} from "./consts.js";
+} from "./consts";
 
 /** Lightbox external props */
 export type LightboxExternalProps = DeepPartial<

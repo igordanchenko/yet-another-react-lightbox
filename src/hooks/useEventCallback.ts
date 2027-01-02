@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { useLayoutEffect } from "./useLayoutEffect.js";
+import { useLayoutEffect } from "./useLayoutEffect";
 
 export function useEventCallback<Args extends unknown[], Return>(
   fn: (...args: Args) => Return,

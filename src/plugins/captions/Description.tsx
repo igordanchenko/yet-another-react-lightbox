@@ -1,9 +1,9 @@
 import * as React from "react";
 
-import { clsx, cssVar, Slide, translateLabel, useLightboxProps } from "../../index.js";
-import { cssPrefix } from "./utils.js";
-import { defaultCaptionsProps, useCaptionsProps } from "./props.js";
-import { useCaptions } from "./CaptionsContext.js";
+import { clsx, cssVar, Slide, translateLabel, useLightboxProps } from "../..";
+import { cssPrefix } from "./utils";
+import { defaultCaptionsProps, useCaptionsProps } from "./props";
+import { useCaptions } from "./CaptionsContext";
 
 export type DescriptionProps = Pick<Slide, "description">;
 

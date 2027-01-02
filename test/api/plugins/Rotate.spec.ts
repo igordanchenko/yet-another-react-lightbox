@@ -10,8 +10,8 @@ import {
   findCurrentSlide,
   lightbox,
   querySelector,
-} from "../../test-utils.js";
-import { Rotate, Thumbnails, Zoom } from "../../../src/plugins/index.js";
+} from "../../test-utils";
+import { Rotate, Thumbnails, Zoom } from "../../../src/plugins";
 import {
   ContainerRect,
   ImageSlide,
@@ -20,7 +20,7 @@ import {
   RotateRef,
   Slide,
   ZoomRef,
-} from "../../../src/index.js";
+} from "../../../src";
 
 const slides: Slide[] = [{ src: "image1" }, { src: "image2" }, { src: "image3" }];
 

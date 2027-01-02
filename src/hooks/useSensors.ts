@@ -9,7 +9,7 @@ import {
   EVENT_ON_POINTER_MOVE,
   EVENT_ON_POINTER_UP,
   EVENT_ON_WHEEL,
-} from "../consts.js";
+} from "../consts";
 
 export type PointerEventType = "onPointerDown" | "onPointerMove" | "onPointerUp" | "onPointerLeave" | "onPointerCancel";
 export type KeyboardEventType = "onKeyDown" | "onKeyUp";

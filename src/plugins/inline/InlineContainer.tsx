@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { clsx, ComponentProps, cssClass, cssVar, LightboxRoot } from "../../index.js";
+import { clsx, ComponentProps, cssClass, cssVar, LightboxRoot } from "../..";
 
 /** Inline plugin container */
 export function InlineContainer({ inline: { className, style, ...rest } = {}, styles, children }: ComponentProps) {

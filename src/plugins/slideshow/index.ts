@@ -1,9 +1,9 @@
 import * as React from "react";
 
-import { PLUGIN_SLIDESHOW } from "../../index.js";
-import { Slideshow } from "./Slideshow.js";
+import { PLUGIN_SLIDESHOW } from "../..";
+import { Slideshow } from "./Slideshow";
 
-declare module "../../types.js" {
+declare module "../../types" {
   interface LightboxProps {
     /** Slideshow plugin settings */
     slideshow?: {

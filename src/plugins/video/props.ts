@@ -1,4 +1,4 @@
-import { LightboxProps, useLightboxProps } from "../../index.js";
+import { LightboxProps, useLightboxProps } from "../..";
 
 export const defaultVideoProps = {
   controls: true,

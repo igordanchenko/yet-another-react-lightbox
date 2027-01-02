@@ -20,8 +20,8 @@ import {
   useEvents,
   useLightboxState,
   useTimeouts,
-} from "../../index.js";
-import { resolveSlideshowProps } from "./props.js";
+} from "../..";
+import { resolveSlideshowProps } from "./props";
 
 export const SlideshowContext = React.createContext<SlideshowRef | null>(null);
 

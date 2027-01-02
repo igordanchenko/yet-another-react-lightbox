@@ -1,9 +1,9 @@
 import * as React from "react";
 
-import { addToolbarButton, createModule, PLUGIN_ROTATE, PluginProps } from "../../index.js";
-import { resolveRotateProps } from "./props.js";
-import { RotateContextProvider } from "./RotateContext.js";
-import { RotateToolbarControl } from "./RotateToolbarControl.js";
+import { addToolbarButton, createModule, PLUGIN_ROTATE, PluginProps } from "../..";
+import { resolveRotateProps } from "./props";
+import { RotateContextProvider } from "./RotateContext";
+import { RotateToolbarControl } from "./RotateToolbarControl";
 
 /** Rotate plugin */
 export function Rotate({ augment, addParent }: PluginProps) {

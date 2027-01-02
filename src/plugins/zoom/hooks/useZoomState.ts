@@ -9,9 +9,9 @@ import {
   useLayoutEffect,
   useLightboxState,
   useSlideRotation,
-} from "../../../index.js";
-import { useZoomProps } from "./useZoomProps.js";
-import { useZoomAnimation } from "./useZoomAnimation.js";
+} from "../../..";
+import { useZoomProps } from "./useZoomProps";
+import { useZoomAnimation } from "./useZoomAnimation";
 
 export function useZoomState(
   imageRect: ContainerRect,

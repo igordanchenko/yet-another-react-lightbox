@@ -8,9 +8,9 @@ import {
   CLASS_FLEX_CENTER,
   MODULE_CONTROLLER,
   MODULE_PORTAL,
-} from "../../consts.js";
-import { Callback, ComponentProps, ContainerRect, ControllerRef } from "../../types.js";
-import { createModule } from "../../config.js";
+} from "../../consts";
+import { Callback, ComponentProps, ContainerRect, ControllerRef } from "../../types";
+import { createModule } from "../../config";
 import {
   cleanup,
   clsx,
@@ -21,7 +21,7 @@ import {
   makeUseContext,
   parseLengthPercentage,
   round,
-} from "../../utils.js";
+} from "../../utils";
 import {
   SubscribeSensors,
   useAnimation,
@@ -31,12 +31,12 @@ import {
   useForkRef,
   useRTL,
   useSensors,
-} from "../../hooks/index.js";
-import { useDocumentContext, useEvents, useLightboxDispatch, useLightboxState } from "../../contexts/index.js";
-import { SwipeState } from "./SwipeState.js";
-import { useWheelSwipe } from "./useWheelSwipe.js";
-import { usePointerSwipe } from "./usePointerSwipe.js";
-import { usePreventWheelDefaults } from "./usePreventWheelDefaults.js";
+} from "../../hooks";
+import { useDocumentContext, useEvents, useLightboxDispatch, useLightboxState } from "../../contexts";
+import { SwipeState } from "./SwipeState";
+import { useWheelSwipe } from "./useWheelSwipe";
+import { usePointerSwipe } from "./usePointerSwipe";
+import { usePreventWheelDefaults } from "./usePreventWheelDefaults";
 
 const cssContainerPrefix = makeComposePrefix("container");
 

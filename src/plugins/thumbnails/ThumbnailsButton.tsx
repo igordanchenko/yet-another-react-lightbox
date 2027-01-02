@@ -1,7 +1,7 @@
 import * as React from "react";
 
-import { createIcon, createIconDisabled, IconButton, useLightboxProps } from "../../index.js";
-import { useThumbnails } from "./ThumbnailsContext.js";
+import { createIcon, createIconDisabled, IconButton, useLightboxProps } from "../..";
+import { useThumbnails } from "./ThumbnailsContext";
 
 const thumbnailsIcon = () => (
   <>

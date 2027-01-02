@@ -9,8 +9,8 @@ import {
   PLUGIN_COUNTER,
   PluginProps,
   useLightboxState,
-} from "../../index.js";
-import { resolveCounterProps } from "./props.js";
+} from "../..";
+import { resolveCounterProps } from "./props";
 
 export function CounterComponent({ counter }: ComponentProps) {
   const { slides, currentIndex } = useLightboxState();

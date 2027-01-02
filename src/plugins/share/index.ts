@@ -1,9 +1,9 @@
-import { PLUGIN_SHARE } from "../../index.js";
-import { Share } from "./Share.js";
+import { PLUGIN_SHARE } from "../..";
+import { Share } from "./Share";
 
-export { isShareSupported } from "./utils.js";
+export { isShareSupported } from "./utils";
 
-declare module "../../types.js" {
+declare module "../../types" {
   interface GenericSlide {
     /** share url or share props */
     share?:

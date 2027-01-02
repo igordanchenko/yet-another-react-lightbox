@@ -1,8 +1,8 @@
 import * as React from "react";
 
-import { PluginProps, Slide, SlideVideo } from "../../index.js";
-import { resolveVideoProps } from "./props.js";
-import { VideoSlide } from "./VideoSlide.js";
+import { PluginProps, Slide, SlideVideo } from "../..";
+import { resolveVideoProps } from "./props";
+import { VideoSlide } from "./VideoSlide";
 
 function isVideoSlide(slide: Slide): slide is SlideVideo {
   return slide.type === "video";

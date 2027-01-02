@@ -1,7 +1,7 @@
 import * as React from "react";
 
-import { createIcon, IconButton, useLightboxProps } from "../../index.js";
-import { useZoom } from "./ZoomController.js";
+import { createIcon, IconButton, useLightboxProps } from "../..";
+import { useZoom } from "./ZoomController";
 
 const ZoomInIcon = createIcon(
   "ZoomIn",

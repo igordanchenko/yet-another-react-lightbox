@@ -1,8 +1,8 @@
 import * as React from "react";
 
-import { Counter } from "./Counter.js";
+import { Counter } from "./Counter";
 
-declare module "../../types.js" {
+declare module "../../types" {
   interface LightboxProps {
     // TODO v4: remove html attributes from `counter` prop
     /** Counter plugin settings */

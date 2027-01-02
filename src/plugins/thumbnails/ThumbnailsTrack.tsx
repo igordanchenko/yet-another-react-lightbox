@@ -23,10 +23,10 @@ import {
   useLightboxState,
   useRTL,
   useSensors,
-} from "../../index.js";
-import { cssPrefix, cssThumbnailPrefix } from "./utils.js";
-import { Thumbnail } from "./Thumbnail.js";
-import { defaultThumbnailsProps, useThumbnailsProps } from "./props.js";
+} from "../..";
+import { cssPrefix, cssThumbnailPrefix } from "./utils";
+import { Thumbnail } from "./Thumbnail";
+import { defaultThumbnailsProps, useThumbnailsProps } from "./props";
 
 function isHorizontal(position: ReturnType<typeof useThumbnailsProps>["position"]) {
   return ["top", "bottom"].includes(position);

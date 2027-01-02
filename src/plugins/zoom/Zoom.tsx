@@ -1,10 +1,10 @@
 import * as React from "react";
 
-import { addToolbarButton, createModule, isImageSlide, Plugin, PLUGIN_ZOOM } from "../../index.js";
-import { resolveZoomProps } from "./props.js";
-import { ZoomContextProvider } from "./ZoomController.js";
-import { ZoomToolbarControl } from "./ZoomToolbarControl.js";
-import { ZoomWrapper } from "./ZoomWrapper.js";
+import { addToolbarButton, createModule, isImageSlide, Plugin, PLUGIN_ZOOM } from "../..";
+import { resolveZoomProps } from "./props";
+import { ZoomContextProvider } from "./ZoomController";
+import { ZoomToolbarControl } from "./ZoomToolbarControl";
+import { ZoomWrapper } from "./ZoomWrapper";
 
 /** Zoom plugin */
 export const Zoom: Plugin = ({ augment, addModule }) => {

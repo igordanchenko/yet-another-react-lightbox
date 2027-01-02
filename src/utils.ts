@@ -1,5 +1,5 @@
 import * as React from "react";
-import { IMAGE_FIT_CONTAIN, IMAGE_FIT_COVER } from "./consts.js";
+import { IMAGE_FIT_CONTAIN, IMAGE_FIT_COVER } from "./consts";
 import {
   CarouselSettings,
   ContainerRect,
@@ -10,7 +10,7 @@ import {
   Slide,
   SlideImage,
   ToolbarSettings,
-} from "./types.js";
+} from "./types";
 
 const cssPrefix = "yarl__";
 

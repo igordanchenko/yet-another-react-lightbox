@@ -1,11 +1,11 @@
 import * as React from "react";
 
-import { PluginProps, addToolbarButton, createModule, PLUGIN_CAPTIONS } from "../../index.js";
-import { Title } from "./Title.js";
-import { Description } from "./Description.js";
-import { CaptionsButton } from "./CaptionsButton.js";
-import { CaptionsContextProvider } from "./CaptionsContext.js";
-import { resolveCaptionsProps } from "./props.js";
+import { PluginProps, addToolbarButton, createModule, PLUGIN_CAPTIONS } from "../..";
+import { Title } from "./Title";
+import { Description } from "./Description";
+import { CaptionsButton } from "./CaptionsButton";
+import { CaptionsContextProvider } from "./CaptionsContext";
+import { resolveCaptionsProps } from "./props";
 
 /** Captions plugin */
 export function Captions({ augment, addModule }: PluginProps) {

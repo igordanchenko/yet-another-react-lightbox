@@ -1,11 +1,11 @@
 import * as React from "react";
 
-import { ComponentProps } from "../types.js";
-import { createModule } from "../config.js";
-import { cssClass, parseInt } from "../utils.js";
-import { useRTL } from "../hooks/index.js";
-import { useDocumentContext } from "../contexts/index.js";
-import { CLASS_NO_SCROLL, CLASS_NO_SCROLL_PADDING, MODULE_NO_SCROLL } from "../consts.js";
+import { ComponentProps } from "../types";
+import { createModule } from "../config";
+import { cssClass, parseInt } from "../utils";
+import { useRTL } from "../hooks";
+import { useDocumentContext } from "../contexts";
+import { CLASS_NO_SCROLL, CLASS_NO_SCROLL_PADDING, MODULE_NO_SCROLL } from "../consts";
 
 const noScroll = cssClass(CLASS_NO_SCROLL);
 const noScrollPadding = cssClass(CLASS_NO_SCROLL_PADDING);

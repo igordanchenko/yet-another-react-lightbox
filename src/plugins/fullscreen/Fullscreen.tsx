@@ -7,10 +7,10 @@ import {
   PLUGIN_FULLSCREEN,
   PLUGIN_THUMBNAILS,
   PluginProps,
-} from "../../index.js";
-import { resolveFullscreenProps } from "./props.js";
-import { FullscreenButton } from "./FullscreenButton.js";
-import { FullscreenContextProvider } from "./FullscreenContext.js";
+} from "../..";
+import { resolveFullscreenProps } from "./props";
+import { FullscreenButton } from "./FullscreenButton";
+import { FullscreenContextProvider } from "./FullscreenContext";
 
 /** Fullscreen plugin */
 export function Fullscreen({ augment, contains, addParent }: PluginProps) {

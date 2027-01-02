@@ -1,7 +1,7 @@
 import * as React from "react";
 
-import { useEvents, useLightboxProps } from "../../contexts/index.js";
-import { useEventCallback, useRTL, UseSensors, useThrottle } from "../../hooks/index.js";
+import { useEvents, useLightboxProps } from "../../contexts";
+import { useEventCallback, useRTL, UseSensors, useThrottle } from "../../hooks";
 import {
   ACTION_CLOSE,
   ACTION_NEXT,
@@ -10,8 +10,8 @@ import {
   VK_ARROW_LEFT,
   VK_ARROW_RIGHT,
   VK_ESCAPE,
-} from "../../consts.js";
-import { useNavigationState } from "./useNavigationState.js";
+} from "../../consts";
+import { useNavigationState } from "./useNavigationState";
 
 export function useKeyboardNavigation<T extends Element>(subscribeSensors: UseSensors<T>["subscribeSensors"]) {
   const isRTL = useRTL();

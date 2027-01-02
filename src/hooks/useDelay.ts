@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { useTimeouts } from "../contexts/Timeouts.js";
+import { useTimeouts } from "../contexts/Timeouts";
 
 export function useDelay() {
   const timeoutId = React.useRef<number>(undefined);

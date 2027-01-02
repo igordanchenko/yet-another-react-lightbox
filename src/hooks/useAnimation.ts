@@ -1,8 +1,8 @@
 import * as React from "react";
 
-import { parseInt } from "../utils.js";
-import { useLayoutEffect } from "./useLayoutEffect.js";
-import { useMotionPreference } from "./useMotionPreference.js";
+import { parseInt } from "../utils";
+import { useLayoutEffect } from "./useLayoutEffect";
+import { useMotionPreference } from "./useMotionPreference";
 
 function currentTransformation(node: HTMLElement) {
   let x = 0;

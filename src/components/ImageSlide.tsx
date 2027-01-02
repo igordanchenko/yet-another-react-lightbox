@@ -1,10 +1,10 @@
 import * as React from "react";
 
-import { CarouselSettings, ContainerRect, Render, SlideImage } from "../types.js";
-import { clsx, cssClass, hasWindow, isImageFitCover, makeComposePrefix, normalizeRotation } from "../utils.js";
-import { useEventCallback } from "../hooks/index.js";
-import { useEvents, useTimeouts } from "../contexts/index.js";
-import { ErrorIcon, LoadingIcon } from "./Icons.js";
+import { CarouselSettings, ContainerRect, Render, SlideImage } from "../types";
+import { clsx, cssClass, hasWindow, isImageFitCover, makeComposePrefix, normalizeRotation } from "../utils";
+import { useEventCallback } from "../hooks";
+import { useEvents, useTimeouts } from "../contexts";
+import { ErrorIcon, LoadingIcon } from "./Icons";
 import {
   activeSlideStatus,
   ELEMENT_ICON,
@@ -13,7 +13,7 @@ import {
   SLIDE_STATUS_LOADING,
   SLIDE_STATUS_PLACEHOLDER,
   SlideStatus,
-} from "../consts.js";
+} from "../consts";
 
 const slidePrefix = makeComposePrefix("slide");
 const slideImagePrefix = makeComposePrefix("slide_image");

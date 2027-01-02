@@ -1,9 +1,9 @@
 import * as React from "react";
 
-import { PLUGIN_FULLSCREEN } from "../../index.js";
-import { Fullscreen } from "./Fullscreen.js";
+import { PLUGIN_FULLSCREEN } from "../..";
+import { Fullscreen } from "./Fullscreen";
 
-declare module "../../types.js" {
+declare module "../../types" {
   interface LightboxProps {
     /** Fullscreen plugin settings */
     fullscreen?: {

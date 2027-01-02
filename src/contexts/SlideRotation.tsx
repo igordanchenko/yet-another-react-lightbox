@@ -1,7 +1,7 @@
 import * as React from "react";
 
-import { Slide } from "../types.js";
-import { normalizeRotation } from "../utils.js";
+import { Slide } from "../types";
+import { normalizeRotation } from "../utils";
 
 export type SlideRotationContextType = (slide: Slide) => number;
 

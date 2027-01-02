@@ -1,7 +1,7 @@
 import * as React from "react";
 
-import { useController } from "../../index.js";
-import { ZoomButton } from "./ZoomButton.js";
+import { useController } from "../..";
+import { ZoomButton } from "./ZoomButton";
 
 export default function ZoomButtonsGroup() {
   const zoomInRef = React.useRef<HTMLButtonElement>(null);

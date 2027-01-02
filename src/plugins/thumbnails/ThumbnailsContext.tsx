@@ -1,9 +1,9 @@
 import * as React from "react";
 
-import { clsx, ComponentProps, cssClass, LightboxPropsProvider, makeUseContext, ThumbnailsRef } from "../../index.js";
-import { cssPrefix } from "./utils.js";
-import { ThumbnailsTrack } from "./ThumbnailsTrack.js";
-import { resolveThumbnailsProps } from "./props.js";
+import { clsx, ComponentProps, cssClass, LightboxPropsProvider, makeUseContext, ThumbnailsRef } from "../..";
+import { cssPrefix } from "./utils";
+import { ThumbnailsTrack } from "./ThumbnailsTrack";
+import { resolveThumbnailsProps } from "./props";
 
 export const ThumbnailsContext = React.createContext<ThumbnailsRef | null>(null);
 

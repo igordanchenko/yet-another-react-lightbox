@@ -12,8 +12,8 @@ import {
   useDocumentContext,
   useEventCallback,
   useLayoutEffect,
-} from "../../index.js";
-import { resolveFullscreenProps } from "./props.js";
+} from "../..";
+import { resolveFullscreenProps } from "./props";
 
 export const FullscreenContext = React.createContext<FullscreenRef | null>(null);
 

@@ -1,4 +1,4 @@
-import { LightboxProps } from "../../index.js";
+import { LightboxProps } from "../..";
 
 export const defaultSlideshowProps = {
   autoplay: false,

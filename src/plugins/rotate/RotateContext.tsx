@@ -12,8 +12,8 @@ import {
   useEventCallback,
   useLightboxProps,
   useLightboxState,
-} from "../../index.js";
-import { useRotateProps } from "./props.js";
+} from "../..";
+import { useRotateProps } from "./props";
 
 export const RotateContext = React.createContext<RotateRef | null>(null);
 

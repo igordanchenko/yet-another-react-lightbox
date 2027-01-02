@@ -1,9 +1,9 @@
 import * as React from "react";
 
-import { PLUGIN_THUMBNAILS } from "../../index.js";
-import { Thumbnails } from "./Thumbnails.js";
+import { PLUGIN_THUMBNAILS } from "../..";
+import { Thumbnails } from "./Thumbnails";
 
-declare module "../../types.js" {
+declare module "../../types" {
   // noinspection JSUnusedGlobalSymbols
   interface GenericSlide {
     /** thumbnail image */

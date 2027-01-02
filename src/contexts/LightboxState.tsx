@@ -1,8 +1,8 @@
 import * as React from "react";
 
-import { LightboxProps, LightboxState, LightboxStateSwipeAction, LightboxStateUpdateAction } from "../types.js";
-import { getSlideIfPresent, getSlideIndex, makeUseContext } from "../utils.js";
-import { UNKNOWN_ACTION_TYPE } from "../consts.js";
+import { LightboxProps, LightboxState, LightboxStateSwipeAction, LightboxStateUpdateAction } from "../types";
+import { getSlideIfPresent, getSlideIndex, makeUseContext } from "../utils";
+import { UNKNOWN_ACTION_TYPE } from "../consts";
 
 export type LightboxStateAction = LightboxStateSwipeAction | LightboxStateUpdateAction;
 

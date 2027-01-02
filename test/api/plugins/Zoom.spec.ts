@@ -1,11 +1,11 @@
 import * as React from "react";
 import { act, fireEvent, render, screen } from "@testing-library/react";
 
-import { clickButton, expectLightboxToBeOpen, findCurrentSlide, lightbox, querySelector } from "../../test-utils.js";
-import { Zoom } from "../../../src/plugins/index.js";
-import type { GenericSlide, Slide, ZoomRef } from "../../../src/index.js";
+import { clickButton, expectLightboxToBeOpen, findCurrentSlide, lightbox, querySelector } from "../../test-utils";
+import { Zoom } from "../../../src/plugins";
+import type { GenericSlide, Slide, ZoomRef } from "../../../src";
 
-declare module "../../../src/types.js" {
+declare module "../../../src/types" {
   interface SlideTypes {
     "custom-slide": CustomSlide;
   }

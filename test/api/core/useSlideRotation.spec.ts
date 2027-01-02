@@ -1,7 +1,7 @@
 import * as React from "react";
 import { renderHook } from "@testing-library/react";
 
-import { SlideRotationContext, useSlideRotation } from "../../../src/index.js";
+import { SlideRotationContext, useSlideRotation } from "../../../src";
 
 function renderWithRotation(rotation: number) {
   return renderHook(() => useSlideRotation({ src: "image1" }), {
