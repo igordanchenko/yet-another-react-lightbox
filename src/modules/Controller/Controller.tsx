@@ -1,5 +1,6 @@
 import * as React from "react";
 
+import { createModule } from "../../config";
 import {
   ACTION_CLOSE,
   ACTION_NEXT,
@@ -9,8 +10,18 @@ import {
   MODULE_CONTROLLER,
   MODULE_PORTAL,
 } from "../../consts";
+import { useDocumentContext, useEvents, useLightboxDispatch, useLightboxState } from "../../contexts";
+import {
+  SubscribeSensors,
+  useAnimation,
+  useContainerRect,
+  useDelay,
+  useEventCallback,
+  useForkRef,
+  useRTL,
+  useSensors,
+} from "../../hooks";
 import { Callback, ComponentProps, ContainerRect, ControllerRef } from "../../types";
-import { createModule } from "../../config";
 import {
   cleanup,
   clsx,
@@ -22,21 +33,10 @@ import {
   parseLengthPercentage,
   round,
 } from "../../utils";
-import {
-  SubscribeSensors,
-  useAnimation,
-  useContainerRect,
-  useDelay,
-  useEventCallback,
-  useForkRef,
-  useRTL,
-  useSensors,
-} from "../../hooks";
-import { useDocumentContext, useEvents, useLightboxDispatch, useLightboxState } from "../../contexts";
 import { SwipeState } from "./SwipeState";
-import { useWheelSwipe } from "./useWheelSwipe";
 import { usePointerSwipe } from "./usePointerSwipe";
 import { usePreventWheelDefaults } from "./usePreventWheelDefaults";
+import { useWheelSwipe } from "./useWheelSwipe";
 
 const cssContainerPrefix = makeComposePrefix("container");
 

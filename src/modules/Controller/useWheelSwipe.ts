@@ -1,9 +1,9 @@
 import * as React from "react";
 
-import { useEventCallback, UseSensors } from "../../hooks";
-import { useTimeouts } from "../../contexts";
-import { SwipeState } from "./SwipeState";
 import { EVENT_ON_WHEEL } from "../../consts";
+import { useTimeouts } from "../../contexts";
+import { useEventCallback, UseSensors } from "../../hooks";
+import { SwipeState } from "./SwipeState";
 
 export function useWheelSwipe<T extends Element = Element>(
   swipeState: SwipeState,

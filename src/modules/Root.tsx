@@ -1,8 +1,8 @@
 import * as React from "react";
 
-import { ComponentProps } from "../types";
 import { createModule } from "../config";
 import { MODULE_ROOT } from "../consts";
+import { ComponentProps } from "../types";
 
 export function Root({ children }: ComponentProps) {
   return <>{children}</>;

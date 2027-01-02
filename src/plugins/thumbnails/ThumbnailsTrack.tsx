@@ -24,9 +24,9 @@ import {
   useRTL,
   useSensors,
 } from "../..";
-import { cssPrefix, cssThumbnailPrefix } from "./utils";
-import { Thumbnail } from "./Thumbnail";
 import { defaultThumbnailsProps, useThumbnailsProps } from "./props";
+import { Thumbnail } from "./Thumbnail";
+import { cssPrefix, cssThumbnailPrefix } from "./utils";
 
 function isHorizontal(position: ReturnType<typeof useThumbnailsProps>["position"]) {
   return ["top", "bottom"].includes(position);

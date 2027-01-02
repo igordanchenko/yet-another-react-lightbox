@@ -55,6 +55,7 @@ npm install yet-another-react-lightbox
 ```jsx
 import * as React from "react";
 import Lightbox from "yet-another-react-lightbox";
+
 import "yet-another-react-lightbox/styles.css";
 
 export default function App() {
@@ -93,6 +94,7 @@ for its viewport size.
 ```jsx
 import * as React from "react";
 import Lightbox from "yet-another-react-lightbox";
+
 import "yet-another-react-lightbox/styles.css";
 
 export default function App() {

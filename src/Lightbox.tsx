@@ -1,8 +1,5 @@
 import * as React from "react";
 
-import { AnimationSettings, ComponentProps, LightboxExternalProps, Node } from "./types";
-import { parseInt } from "./utils";
-import { LightboxDefaultProps } from "./props";
 import { createNode, withPlugins } from "./config";
 import {
   A11yContextProvider,
@@ -20,6 +17,9 @@ import {
   RootModule,
   ToolbarModule,
 } from "./modules";
+import { LightboxDefaultProps } from "./props";
+import { AnimationSettings, ComponentProps, LightboxExternalProps, Node } from "./types";
+import { parseInt } from "./utils";
 
 function renderNode(node: Node, props: ComponentProps): React.ReactElement {
   return React.createElement(

@@ -19,7 +19,8 @@
     opacity: 0;
     overflow: hidden;
     z-index: common.globalVar(portal_zindex, 9999);
-    transition: opacity common.globalVar(fade_animation_duration, 250ms) common.globalVar(fade_animation_timing_function, ease);
+    transition: opacity common.globalVar(fade_animation_duration, 250ms)
+      common.globalVar(fade_animation_timing_function, ease);
 
     // Some modal libraries (e.g., Radix UI, Chakra UI) set `pointer-events: none` on <body>
     // while their dialog is open, as part of their outside-click handling. The lightbox
@@ -66,7 +67,8 @@
           (
             100 * var(--yarl__carousel_slides_count) + (var(--yarl__carousel_slides_count) - 1) *
               var(--yarl__carousel_spacing_percent, 0)
-          ) * var(--yarl__carousel_spacing_percent, 0) * 1%
+          ) *
+          var(--yarl__carousel_spacing_percent, 0) * 1%
       );
     }
   }
@@ -87,7 +89,8 @@
         (
           100 * var(--yarl__carousel_slides_count) + (var(--yarl__carousel_slides_count) - 1) *
             var(--yarl__carousel_spacing_percent, 0)
-        ) * var(--yarl__carousel_padding_percent, 0) * 1%
+        ) *
+        var(--yarl__carousel_padding_percent, 0) * 1%
     );
 
     [dir="rtl"] & {

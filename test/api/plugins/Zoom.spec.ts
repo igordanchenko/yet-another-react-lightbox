@@ -1,9 +1,9 @@
-import * as React from "react";
 import { act, fireEvent, render, screen } from "@testing-library/react";
+import * as React from "react";
 
-import { clickButton, expectLightboxToBeOpen, findCurrentSlide, lightbox, querySelector } from "../../test-utils";
-import { Zoom } from "../../../src/plugins";
 import type { GenericSlide, Slide, ZoomRef } from "../../../src";
+import { Zoom } from "../../../src/plugins";
+import { clickButton, expectLightboxToBeOpen, findCurrentSlide, lightbox, querySelector } from "../../test-utils";
 
 declare module "../../../src/types" {
   interface SlideTypes {

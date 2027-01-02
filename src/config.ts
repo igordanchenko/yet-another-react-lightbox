@@ -1,5 +1,5 @@
-import { Augmentation, Component, Module, Node, Plugin } from "./types";
 import { MODULE_CONTROLLER } from "./consts";
+import { Augmentation, Component, Module, Node, Plugin } from "./types";
 
 export function createModule(name: string, component: Component): Module {
   return { name, component };

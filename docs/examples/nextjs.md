@@ -95,10 +95,10 @@ export default function NextJsImage({ slide, offset, rect }) {
 
 ```jsx
 import Lightbox from "yet-another-react-lightbox";
+
 import "yet-another-react-lightbox/styles.css";
 
 import NextJsImage from "@/components/NextJsImage";
-
 import image1 from "@/public/images/image01.jpg";
 import image2 from "@/public/images/image02.jpg";
 import image3 from "@/public/images/image03.jpg";
@@ -132,11 +132,11 @@ with `next/image` via a custom `render.thumbnails` function.
 ```jsx
 import Lightbox from "yet-another-react-lightbox";
 import Thumbnails from "yet-another-react-lightbox/plugins/thumbnails";
+
 import "yet-another-react-lightbox/styles.css";
 import "yet-another-react-lightbox/plugins/thumbnails.css";
 
 import NextJsImage from "@/components/NextJsImage";
-
 import image1 from "@/public/images/image01.jpg";
 import image2 from "@/public/images/image02.jpg";
 import image3 from "@/public/images/image03.jpg";
@@ -163,6 +163,7 @@ using Zoom plugin.
 ```jsx
 import Lightbox from "yet-another-react-lightbox";
 import Zoom from "yet-another-react-lightbox/plugins/zoom";
+
 import "yet-another-react-lightbox/styles.css";
 
 import image1 from "@/public/images/image01.jpg";
@@ -314,11 +315,11 @@ thumbnails as well.
 import Lightbox from "yet-another-react-lightbox";
 import Rotate from "yet-another-react-lightbox/plugins/rotate";
 import Thumbnails from "yet-another-react-lightbox/plugins/thumbnails";
+
 import "yet-another-react-lightbox/styles.css";
 import "yet-another-react-lightbox/plugins/thumbnails.css";
 
 import NextJsImage from "@/components/NextJsImage";
-
 import image1 from "@/public/images/image01.jpg";
 import image2 from "@/public/images/image02.jpg";
 import image3 from "@/public/images/image03.jpg";

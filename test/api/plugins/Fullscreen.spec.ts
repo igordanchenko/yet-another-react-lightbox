@@ -1,10 +1,10 @@
-import * as React from "react";
 import { act, render } from "@testing-library/react";
+import * as React from "react";
 import { vi } from "vitest";
 
-import { clickButton, expectNotToContainButton, expectToContainButton, lightbox } from "../../test-utils";
-import { Fullscreen, Thumbnails } from "../../../src/plugins";
 import { LightboxExternalProps } from "../../../src";
+import { Fullscreen, Thumbnails } from "../../../src/plugins";
+import { clickButton, expectNotToContainButton, expectToContainButton, lightbox } from "../../test-utils";
 
 function renderLightbox(props?: LightboxExternalProps) {
   return render(lightbox({ plugins: [Fullscreen], ...props }));

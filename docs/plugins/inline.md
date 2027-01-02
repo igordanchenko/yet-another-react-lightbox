@@ -45,6 +45,7 @@ The plugin adds and overrides the following `Lightbox` properties.
 ```jsx
 import Lightbox from "yet-another-react-lightbox";
 import Inline from "yet-another-react-lightbox/plugins/inline";
+
 import "yet-another-react-lightbox/styles.css";
 
 // ...

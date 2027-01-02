@@ -1,5 +1,5 @@
-import { LightboxProps } from "./types";
 import { ACTION_CLOSE, IMAGE_FIT_CONTAIN } from "./consts";
+import { LightboxProps } from "./types";
 
 export const LightboxDefaultProps: LightboxProps = {
   open: false,

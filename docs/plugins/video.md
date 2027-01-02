@@ -146,6 +146,7 @@ can be used as defaults for all video slides within a lightbox.
 ```jsx
 import Lightbox from "yet-another-react-lightbox";
 import Video from "yet-another-react-lightbox/plugins/video";
+
 import "yet-another-react-lightbox/styles.css";
 
 // ...

@@ -8,9 +8,9 @@ import {
   PLUGIN_THUMBNAILS,
   PluginProps,
 } from "../..";
-import { resolveFullscreenProps } from "./props";
 import { FullscreenButton } from "./FullscreenButton";
 import { FullscreenContextProvider } from "./FullscreenContext";
+import { resolveFullscreenProps } from "./props";
 
 /** Fullscreen plugin */
 export function Fullscreen({ augment, contains, addParent }: PluginProps) {

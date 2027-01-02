@@ -122,6 +122,7 @@ return (
 ```jsx
 import Lightbox from "yet-another-react-lightbox";
 import Slideshow from "yet-another-react-lightbox/plugins/slideshow";
+
 import "yet-another-react-lightbox/styles.css";
 
 // ...

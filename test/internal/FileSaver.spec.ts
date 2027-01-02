@@ -1,7 +1,7 @@
 import { vi } from "vitest";
 
-import { mockNavigation } from "../test-utils";
 import { parseContentDispositionFilename, saveAs } from "../../src/plugins/download/FileSaver";
+import { mockNavigation } from "../test-utils";
 
 describe("FileSaver", () => {
   afterEach(() => {

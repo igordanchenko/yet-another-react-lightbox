@@ -1,9 +1,9 @@
 import { render, screen } from "@testing-library/react";
 import { vi } from "vitest";
 
-import { clickButton, expectLightboxToBeOpen, lightbox, mockNavigation } from "../../test-utils";
-import { Download } from "../../../src/plugins";
 import { LightboxExternalProps } from "../../../src";
+import { Download } from "../../../src/plugins";
+import { clickButton, expectLightboxToBeOpen, lightbox, mockNavigation } from "../../test-utils";
 
 function renderLightbox(props?: LightboxExternalProps) {
   return render(lightbox({ plugins: [Download], ...props }));

@@ -1,7 +1,10 @@
 import * as React from "react";
 
-import { ComponentProps, Slide } from "../types";
+import { ImageSlide } from "../components";
 import { createModule } from "../config";
+import { CLASS_FLEX_CENTER, CLASS_SLIDE, MODULE_CAROUSEL } from "../consts";
+import { useA11yContext, useDocumentContext, useLightboxProps, useLightboxState, useSlideRotation } from "../contexts";
+import { ComponentProps, Slide } from "../types";
 import {
   calculatePreload,
   clsx,
@@ -17,10 +20,7 @@ import {
   translateLabel,
   translateSlideCounter,
 } from "../utils";
-import { ImageSlide } from "../components";
 import { useController } from "./Controller";
-import { useA11yContext, useDocumentContext, useLightboxProps, useLightboxState, useSlideRotation } from "../contexts";
-import { CLASS_FLEX_CENTER, CLASS_SLIDE, MODULE_CAROUSEL } from "../consts";
 
 function cssPrefix(value?: string) {
   return composePrefix(MODULE_CAROUSEL, value);

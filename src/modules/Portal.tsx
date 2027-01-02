@@ -1,14 +1,14 @@
 import * as React from "react";
 import { createPortal } from "react-dom";
 
-import { ComponentProps } from "../types";
-import { LightboxDefaultProps } from "../props";
-import { createModule } from "../config";
-import { clsx, composePrefix, cssClass, cssVar, reflow, translateLabel } from "../utils";
-import { useEventCallback, useMotionPreference } from "../hooks";
-import { useEvents, useTimeouts } from "../contexts";
 import { LightboxRoot } from "../components";
+import { createModule } from "../config";
 import { ACTION_CLOSE, CLASS_NO_SCROLL_PADDING, MODULE_PORTAL } from "../consts";
+import { useEvents, useTimeouts } from "../contexts";
+import { useEventCallback, useMotionPreference } from "../hooks";
+import { LightboxDefaultProps } from "../props";
+import { ComponentProps } from "../types";
+import { clsx, composePrefix, cssClass, cssVar, reflow, translateLabel } from "../utils";
 
 function cssPrefix(value?: string) {
   return composePrefix(MODULE_PORTAL, value);

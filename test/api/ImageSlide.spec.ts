@@ -1,8 +1,8 @@
-import * as React from "react";
 import { render } from "@testing-library/react";
+import * as React from "react";
 
-import { findCurrentSlide, lightbox } from "../test-utils";
 import { ImageFit, ImageSlide, isImageSlide, SlideImage } from "../../src";
+import { findCurrentSlide, lightbox } from "../test-utils";
 
 const slide: SlideImage = {
   src: "image",

@@ -1,17 +1,7 @@
-import * as React from "react";
 import { act, render, screen } from "@testing-library/react";
+import * as React from "react";
 import { vi } from "vitest";
 
-import {
-  clickButton,
-  expectCurrentImageToBe,
-  expectNotToContainButton,
-  expectToContainButton,
-  findCurrentSlide,
-  lightbox,
-  querySelector,
-} from "../../test-utils";
-import { Rotate, Thumbnails, Zoom } from "../../../src/plugins";
 import {
   ContainerRect,
   ImageSlide,
@@ -21,6 +11,16 @@ import {
   Slide,
   ZoomRef,
 } from "../../../src";
+import { Rotate, Thumbnails, Zoom } from "../../../src/plugins";
+import {
+  clickButton,
+  expectCurrentImageToBe,
+  expectNotToContainButton,
+  expectToContainButton,
+  findCurrentSlide,
+  lightbox,
+  querySelector,
+} from "../../test-utils";
 
 const slides: Slide[] = [{ src: "image1" }, { src: "image2" }, { src: "image3" }];
 

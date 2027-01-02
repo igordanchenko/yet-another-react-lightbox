@@ -1,8 +1,8 @@
 import * as React from "react";
 
 import { createIcon, IconButton, isImageSlide, useLightboxProps, useLightboxState } from "../..";
-import { resolveDownloadProps } from "./props";
 import { saveAs } from "./FileSaver";
+import { resolveDownloadProps } from "./props";
 
 const DownloadIcon = createIcon(
   "DownloadIcon",

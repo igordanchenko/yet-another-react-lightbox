@@ -269,6 +269,7 @@ function that follows these steps.
 ```jsx
 import Lightbox from "yet-another-react-lightbox";
 import Rotate from "yet-another-react-lightbox/plugins/rotate";
+
 import "yet-another-react-lightbox/styles.css";
 
 // ...

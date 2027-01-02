@@ -10,8 +10,8 @@ import {
   useLightboxState,
   useSlideRotation,
 } from "../../..";
-import { useZoomProps } from "./useZoomProps";
 import { useZoomAnimation } from "./useZoomAnimation";
+import { useZoomProps } from "./useZoomProps";
 
 export function useZoomState(
   imageRect: ContainerRect,

@@ -2,8 +2,8 @@ import * as React from "react";
 
 import { addToolbarButton, createModule, PLUGIN_SLIDESHOW, PluginProps } from "../..";
 import { resolveSlideshowProps } from "./props";
-import { SlideshowContextProvider } from "./SlideshowContext";
 import { SlideshowButton } from "./SlideshowButton";
+import { SlideshowContextProvider } from "./SlideshowContext";
 
 /** Slideshow plugin */
 export function Slideshow({ augment, addModule }: PluginProps) {

@@ -1,10 +1,10 @@
-import * as React from "react";
 import { act, render, screen } from "@testing-library/react";
+import * as React from "react";
 import { vi } from "vitest";
 
-import { expectToContainButton, lightbox } from "../../test-utils";
-import { Slideshow } from "../../../src/plugins";
 import { isImageSlide, LightboxExternalProps, SlideshowRef } from "../../../src";
+import { Slideshow } from "../../../src/plugins";
+import { expectToContainButton, lightbox } from "../../test-utils";
 
 function renderLightbox(props?: LightboxExternalProps) {
   return render(

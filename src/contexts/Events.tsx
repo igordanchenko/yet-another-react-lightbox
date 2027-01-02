@@ -1,7 +1,7 @@
 import * as React from "react";
 
-import { makeUseContext } from "../utils";
 import { EventTypes } from "../types";
+import { makeUseContext } from "../utils";
 
 export type Topic = keyof EventTypes;
 

@@ -1,8 +1,8 @@
 import { render, screen } from "@testing-library/react";
 
-import { lightbox, expectLightboxToBeOpen } from "../../test-utils";
-import { Counter } from "../../../src/plugins";
 import { LightboxExternalProps } from "../../../src";
+import { Counter } from "../../../src/plugins";
+import { lightbox, expectLightboxToBeOpen } from "../../test-utils";
 
 function renderLightbox(props?: LightboxExternalProps) {
   return render(lightbox({ plugins: [Counter], ...props }));

@@ -9,8 +9,8 @@ import {
   PluginProps,
 } from "../..";
 import { resolveThumbnailsProps } from "./props";
-import { ThumbnailsContextProvider } from "./ThumbnailsContext";
 import { ThumbnailsButton } from "./ThumbnailsButton";
+import { ThumbnailsContextProvider } from "./ThumbnailsContext";
 
 /** Thumbnails plugin */
 export function Thumbnails({ augment, contains, append, addParent }: PluginProps) {

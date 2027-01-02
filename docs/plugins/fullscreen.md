@@ -120,6 +120,7 @@ return (
 ```jsx
 import Lightbox from "yet-another-react-lightbox";
 import Fullscreen from "yet-another-react-lightbox/plugins/fullscreen";
+
 import "yet-another-react-lightbox/styles.css";
 
 // ...

@@ -1,7 +1,6 @@
 import * as React from "react";
 
 import { PLUGIN_CAPTIONS } from "../..";
-
 import { Captions } from "./Captions";
 
 declare module "../../types" {

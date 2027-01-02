@@ -1,8 +1,8 @@
 import * as React from "react";
 
 import Lightbox from "../src";
-import Counter from "../src/plugins/counter";
 import Captions from "../src/plugins/captions";
+import Counter from "../src/plugins/counter";
 import Download from "../src/plugins/download";
 import Fullscreen from "../src/plugins/fullscreen";
 import Rotate from "../src/plugins/rotate";

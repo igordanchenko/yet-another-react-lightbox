@@ -1,4 +1,5 @@
 import * as React from "react";
+
 import { IMAGE_FIT_CONTAIN, IMAGE_FIT_COVER } from "./consts";
 import {
   CarouselSettings,
