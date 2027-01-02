@@ -1,7 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import { vi } from "vitest";
 
-import { LightboxExternalProps } from "../../../src";
+import type { LightboxExternalProps } from "../../../src";
 import { Download } from "../../../src/plugins";
 import { clickButton, expectLightboxToBeOpen, lightbox, mockNavigation } from "../../test-utils";
 

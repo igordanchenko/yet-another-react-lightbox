@@ -1,12 +1,11 @@
 import * as React from "react";
 
+import type { ComponentProps, FullscreenRef } from "../..";
 import {
   CLASS_FULLSIZE,
   cleanup,
   clsx,
-  ComponentProps,
   cssClass,
-  FullscreenRef,
   makeUseContext,
   PLUGIN_FULLSCREEN,
   useDocumentContext,

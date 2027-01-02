@@ -1,19 +1,17 @@
 import * as React from "react";
 
+import type { ComponentProps, SlideshowRef, SlideStatus } from "../..";
 import {
   ACTIVE_SLIDE_COMPLETE,
   ACTIVE_SLIDE_ERROR,
   ACTIVE_SLIDE_LOADING,
   ACTIVE_SLIDE_PLAYING,
   cleanup,
-  ComponentProps,
   makeUseContext,
   SLIDE_STATUS_COMPLETE,
   SLIDE_STATUS_ERROR,
   SLIDE_STATUS_LOADING,
   SLIDE_STATUS_PLAYING,
-  SlideshowRef,
-  SlideStatus,
   useA11yContext,
   useController,
   useEventCallback,

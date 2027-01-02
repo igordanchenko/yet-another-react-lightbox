@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { ContainerRect } from "../types";
+import type { ContainerRect } from "../types";
 
 export function useContainerRect<T extends HTMLElement = HTMLElement>() {
   const containerRef = React.useRef<T>(null);

@@ -2,7 +2,7 @@ import * as React from "react";
 
 import { ELEMENT_BUTTON, ELEMENT_ICON } from "../consts";
 import { useLightboxProps } from "../contexts";
-import { Label } from "../types";
+import type { Label } from "../types";
 import { clsx, cssClass, translateLabel } from "../utils";
 
 export type IconButtonProps = React.ComponentProps<"button"> & {

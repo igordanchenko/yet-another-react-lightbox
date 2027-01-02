@@ -1,5 +1,6 @@
 import * as React from "react";
 
+import type { SlideStatus } from "../consts";
 import {
   activeSlideStatus,
   ELEMENT_ICON,
@@ -7,11 +8,10 @@ import {
   SLIDE_STATUS_ERROR,
   SLIDE_STATUS_LOADING,
   SLIDE_STATUS_PLACEHOLDER,
-  SlideStatus,
 } from "../consts";
 import { useEvents, useTimeouts } from "../contexts";
 import { useEventCallback } from "../hooks";
-import { CarouselSettings, ContainerRect, Render, SlideImage } from "../types";
+import type { CarouselSettings, ContainerRect, Render, SlideImage } from "../types";
 import { clsx, cssClass, hasWindow, isImageFitCover, makeComposePrefix, normalizeRotation } from "../utils";
 import { ErrorIcon, LoadingIcon } from "./Icons";
 

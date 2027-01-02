@@ -2,7 +2,7 @@ import { act, render } from "@testing-library/react";
 import * as React from "react";
 import { vi } from "vitest";
 
-import { LightboxExternalProps } from "../../../src";
+import type { LightboxExternalProps } from "../../../src";
 import { Fullscreen, Thumbnails } from "../../../src/plugins";
 import { clickButton, expectNotToContainButton, expectToContainButton, lightbox } from "../../test-utils";
 

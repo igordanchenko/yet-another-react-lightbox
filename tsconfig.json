@@ -1,15 +1,17 @@
 {
   "compilerOptions": {
     "strict": true,
+    "noEmit": true,
     "target": "ES2018",
     "module": "ESNext",
     "moduleResolution": "Bundler",
     "jsx": "react",
-    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "lib": ["ES2020", "DOM"],
+    "types": ["vitest/globals"],
     "skipLibCheck": true,
-    "isolatedModules": true,
-    "forceConsistentCasingInFileNames": true,
-    "types": ["vitest/globals"]
+    "moduleDetection": "force",
+    "verbatimModuleSyntax": true,
+    "allowImportingTsExtensions": true
   },
   "exclude": ["dev", "dist", "test/package"]
 }

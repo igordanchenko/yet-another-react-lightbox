@@ -4,7 +4,7 @@ import { createModule } from "../config";
 import { CLASS_NO_SCROLL, CLASS_NO_SCROLL_PADDING, MODULE_NO_SCROLL } from "../consts";
 import { useDocumentContext } from "../contexts";
 import { useRTL } from "../hooks";
-import { ComponentProps } from "../types";
+import type { ComponentProps } from "../types";
 import { cssClass, parseInt } from "../utils";
 
 const noScroll = cssClass(CLASS_NO_SCROLL);

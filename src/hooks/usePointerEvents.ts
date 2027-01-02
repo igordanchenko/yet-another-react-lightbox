@@ -8,7 +8,7 @@ import {
   EVENT_ON_POINTER_UP,
 } from "../consts";
 import { cleanup } from "../utils";
-import { UseSensors } from "./useSensors";
+import type { UseSensors } from "./useSensors";
 
 export function usePointerEvents<T extends Element = Element>(
   subscribeSensors: UseSensors<T>["subscribeSensors"],

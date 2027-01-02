@@ -1,7 +1,7 @@
 import { render } from "@testing-library/react";
 import { vi } from "vitest";
 
-import { LightboxExternalProps } from "../../../src";
+import type { LightboxExternalProps } from "../../../src";
 import { Video } from "../../../src/plugins";
 import { findCurrentSlide, lightbox } from "../../test-utils";
 

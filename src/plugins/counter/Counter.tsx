@@ -1,15 +1,7 @@
 import * as React from "react";
 
-import {
-  clsx,
-  ComponentProps,
-  createModule,
-  cssClass,
-  MODULE_CONTROLLER,
-  PLUGIN_COUNTER,
-  PluginProps,
-  useLightboxState,
-} from "../..";
+import type { ComponentProps, PluginProps } from "../..";
+import { clsx, createModule, cssClass, MODULE_CONTROLLER, PLUGIN_COUNTER, useLightboxState } from "../..";
 import { resolveCounterProps } from "./props";
 
 export function CounterComponent({ counter }: ComponentProps) {

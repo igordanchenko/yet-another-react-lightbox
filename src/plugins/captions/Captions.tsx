@@ -1,6 +1,7 @@
 import * as React from "react";
 
-import { PluginProps, addToolbarButton, createModule, PLUGIN_CAPTIONS } from "../..";
+import type { PluginProps } from "../..";
+import { addToolbarButton, createModule, PLUGIN_CAPTIONS } from "../..";
 import { CaptionsButton } from "./CaptionsButton";
 import { CaptionsContextProvider } from "./CaptionsContext";
 import { Description } from "./Description";

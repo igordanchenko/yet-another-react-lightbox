@@ -1,12 +1,10 @@
 import * as React from "react";
 
+import type { ImageSlideProps, ImageSource, SlideImage } from "../..";
 import {
   devicePixelRatio,
   ImageSlide,
-  ImageSlideProps,
-  ImageSource,
   isImageFitCover,
-  SlideImage,
   UNKNOWN_ACTION_TYPE,
   useEventCallback,
   useLayoutEffect,

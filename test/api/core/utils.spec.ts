@@ -2,16 +2,8 @@ import { render, screen } from "@testing-library/react";
 import * as React from "react";
 import { vi } from "vitest";
 
-import {
-  cleanup,
-  clsx,
-  cssClass,
-  cssVar,
-  Labels,
-  makeUseContext,
-  normalizeRotation,
-  translateLabel,
-} from "../../../src";
+import type { Labels } from "../../../src";
+import { cleanup, clsx, cssClass, cssVar, makeUseContext, normalizeRotation, translateLabel } from "../../../src";
 
 describe("utils", () => {
   describe("cslx", () => {

@@ -131,6 +131,7 @@
   "scripts": {
     "prepare": "husky",
     "clean": "rimraf dist",
+    "typecheck": "tsc && tsc -p dev",
     "start": "npm-run-all clean --parallel \"build:* -- -w\"",
     "build": "npm-run-all clean build:scss build:css build:js",
     "build:scss": "sass src --no-source-map",
@@ -148,7 +149,7 @@
     "dev:build": "vite build --config dev/vite.config.ts",
     "dev:preview": "vite preview --config dev/vite.config.ts",
     "size": "size-limit",
-    "ci": "npm-run-all build test test:dist test:package lint size"
+    "ci": "npm-run-all typecheck build test test:dist test:package lint size"
   },
   "peerDependencies": {
     "@types/react": "^16 || ^17 || ^18 || ^19",

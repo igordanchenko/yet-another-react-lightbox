@@ -1,13 +1,11 @@
 import * as React from "react";
 
+import type { ComponentProps, RotateRef, Slide } from "../..";
 import {
-  ComponentProps,
   getSlideKey,
   isImageSlide,
   makeUseContext,
   normalizeRotation,
-  RotateRef,
-  Slide,
   SlideRotationContext,
   useEventCallback,
   useLightboxProps,

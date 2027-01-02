@@ -1,6 +1,7 @@
 import * as React from "react";
 
-import { CaptionsRef, ComponentProps, makeUseContext } from "../..";
+import type { CaptionsRef, ComponentProps } from "../..";
+import { makeUseContext } from "../..";
 import { resolveCaptionsProps } from "./props";
 
 export const CaptionsContext = React.createContext<CaptionsRef | null>(null);

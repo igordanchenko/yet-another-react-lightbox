@@ -1,6 +1,7 @@
 import * as React from "react";
 
-import { addToolbarButton, PluginProps } from "../..";
+import type { PluginProps } from "../..";
+import { addToolbarButton } from "../..";
 import { resolveShareProps } from "./props";
 import { ShareButton } from "./ShareButton";
 

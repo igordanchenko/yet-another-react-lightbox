@@ -56,9 +56,10 @@ git checkout -b feat/my-new-feature
 npm run dev
 ```
 
-7. Make changes, run tests:
+7. Make changes, run type checks and tests:
 
 ```shell
+npm run typecheck
 npm run test
 ```
 

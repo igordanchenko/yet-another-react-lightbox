@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { PLUGIN_ZOOM } from "../..";
+import type { PLUGIN_ZOOM } from "../..";
 import { Zoom } from "./Zoom";
 
 declare module "../../types" {

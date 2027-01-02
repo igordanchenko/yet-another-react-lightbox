@@ -2,7 +2,7 @@ import { render, screen } from "@testing-library/react";
 import * as React from "react";
 import { vi } from "vitest";
 
-import { ControllerRef, LightboxExternalProps } from "../../../src";
+import type { ControllerRef, LightboxExternalProps } from "../../../src";
 import { Inline } from "../../../src/plugins";
 import { lightbox, expectLightboxToBeOpen } from "../../test-utils";
 

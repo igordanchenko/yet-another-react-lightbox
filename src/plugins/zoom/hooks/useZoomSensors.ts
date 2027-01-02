@@ -11,7 +11,7 @@ import {
   usePointerEvents,
 } from "../../..";
 import { useZoomProps } from "./useZoomProps";
-import { useZoomState } from "./useZoomState";
+import type { useZoomState } from "./useZoomState";
 
 function distance(pointerA: React.MouseEvent, pointerB: React.MouseEvent) {
   return Math.hypot(pointerA.clientX - pointerB.clientX, pointerA.clientY - pointerB.clientY);

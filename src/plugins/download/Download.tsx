@@ -1,6 +1,7 @@
 import * as React from "react";
 
-import { addToolbarButton, PLUGIN_DOWNLOAD, PluginProps } from "../..";
+import type { PluginProps } from "../..";
+import { addToolbarButton, PLUGIN_DOWNLOAD } from "../..";
 import { DownloadButton } from "./DownloadButton";
 import { resolveDownloadProps } from "./props";
 

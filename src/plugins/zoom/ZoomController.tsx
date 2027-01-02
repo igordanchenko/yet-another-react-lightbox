@@ -1,6 +1,7 @@
 import * as React from "react";
 
-import { ComponentProps, ContainerRect, makeUseContext, useController, ZoomRef } from "../..";
+import type { ComponentProps, ContainerRect, ZoomRef } from "../..";
+import { makeUseContext, useController } from "../..";
 import { useZoomCallback, useZoomImageRect, useZoomProps, useZoomSensors, useZoomState } from "./hooks";
 
 export type ActiveZoomWrapper = {

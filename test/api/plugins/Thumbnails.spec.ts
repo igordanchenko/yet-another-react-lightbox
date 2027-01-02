@@ -1,7 +1,7 @@
 import { act, render, screen } from "@testing-library/react";
 import * as React from "react";
 
-import { LightboxExternalProps } from "../../../src";
+import type { LightboxExternalProps } from "../../../src";
 import { Fullscreen, Thumbnails, Video } from "../../../src/plugins";
 import { clickButton, expectCurrentImageToBe, expectToContainButton, lightbox } from "../../test-utils";
 

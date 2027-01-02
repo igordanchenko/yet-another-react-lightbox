@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { PLUGIN_THUMBNAILS } from "../..";
+import type { PLUGIN_THUMBNAILS } from "../..";
 import { Thumbnails } from "./Thumbnails";
 
 declare module "../../types" {

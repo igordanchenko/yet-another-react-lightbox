@@ -7,7 +7,7 @@ import { ACTION_CLOSE, CLASS_NO_SCROLL_PADDING, MODULE_PORTAL } from "../consts"
 import { useEvents, useTimeouts } from "../contexts";
 import { useEventCallback, useMotionPreference } from "../hooks";
 import { LightboxDefaultProps } from "../props";
-import { ComponentProps } from "../types";
+import type { ComponentProps } from "../types";
 import { clsx, composePrefix, cssClass, cssVar, reflow, translateLabel } from "../utils";
 
 function cssPrefix(value?: string) {

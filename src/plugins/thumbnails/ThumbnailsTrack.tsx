@@ -1,5 +1,6 @@
 import * as React from "react";
 
+import type { Slide } from "../..";
 import {
   ACTION_NEXT,
   ACTION_PREV,
@@ -13,7 +14,6 @@ import {
   getSlide,
   getSlideKey,
   hasSlides,
-  Slide,
   translateLabel,
   useAnimation,
   useEventCallback,

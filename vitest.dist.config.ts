@@ -1,6 +1,6 @@
 import { defineConfig, mergeConfig } from "vitest/config";
 
-import baseConfig from "./vitest.config.js";
+import baseConfig from "./vitest.config.ts";
 
 /** Runs the public API specs against the build output. Requires `npm run build`. */
 export default mergeConfig(

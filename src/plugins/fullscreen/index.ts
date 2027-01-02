@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { PLUGIN_FULLSCREEN } from "../..";
+import type { PLUGIN_FULLSCREEN } from "../..";
 import { Fullscreen } from "./Fullscreen";
 
 declare module "../../types" {

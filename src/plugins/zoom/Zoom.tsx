@@ -1,6 +1,7 @@
 import * as React from "react";
 
-import { addToolbarButton, createModule, isImageSlide, Plugin, PLUGIN_ZOOM } from "../..";
+import type { Plugin } from "../..";
+import { addToolbarButton, createModule, isImageSlide, PLUGIN_ZOOM } from "../..";
 import { resolveZoomProps } from "./props";
 import { ZoomContextProvider } from "./ZoomController";
 import { ZoomToolbarControl } from "./ZoomToolbarControl";

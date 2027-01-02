@@ -1,17 +1,15 @@
 import * as React from "react";
 
+import type { ContainerRect, LightboxProps, RenderSlideProps } from "../..";
 import {
   CLASS_FLEX_CENTER,
   CLASS_FULLSIZE,
   CLASS_SLIDE_WRAPPER,
   CLASS_SLIDE_WRAPPER_INTERACTIVE,
   clsx,
-  ContainerRect,
   cssClass,
   ImageSlide,
   isImageSlide,
-  LightboxProps,
-  RenderSlideProps,
   useLayoutEffect,
   useLightboxProps,
   useLightboxState,

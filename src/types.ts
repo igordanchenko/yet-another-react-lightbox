@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import {
+import type {
   ACTION_CLOSE,
   ACTION_NEXT,
   ACTION_PREV,

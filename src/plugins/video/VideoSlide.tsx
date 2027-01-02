@@ -1,5 +1,6 @@
 import * as React from "react";
 
+import type { LightboxProps, SlideVideo } from "../..";
 import {
   ACTIVE_SLIDE_COMPLETE,
   ACTIVE_SLIDE_LOADING,
@@ -8,9 +9,7 @@ import {
   CLASS_SLIDE_WRAPPER,
   clsx,
   cssClass,
-  LightboxProps,
   reflow,
-  SlideVideo,
   useContainerRect,
   useDocumentContext,
   useEventCallback,

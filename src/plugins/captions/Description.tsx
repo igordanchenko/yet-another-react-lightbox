@@ -1,6 +1,7 @@
 import * as React from "react";
 
-import { clsx, cssVar, Slide, translateLabel, useLightboxProps } from "../..";
+import type { Slide } from "../..";
+import { clsx, cssVar, translateLabel, useLightboxProps } from "../..";
 import { useCaptions } from "./CaptionsContext";
 import { defaultCaptionsProps, useCaptionsProps } from "./props";
 import { cssPrefix } from "./utils";

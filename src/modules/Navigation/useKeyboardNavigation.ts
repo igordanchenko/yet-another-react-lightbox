@@ -10,7 +10,8 @@ import {
   VK_ESCAPE,
 } from "../../consts";
 import { useEvents, useLightboxProps } from "../../contexts";
-import { useEventCallback, useRTL, UseSensors, useThrottle } from "../../hooks";
+import type { UseSensors } from "../../hooks";
+import { useEventCallback, useRTL, useThrottle } from "../../hooks";
 import { useNavigationState } from "./useNavigationState";
 
 export function useKeyboardNavigation<T extends Element>(subscribeSensors: UseSensors<T>["subscribeSensors"]) {

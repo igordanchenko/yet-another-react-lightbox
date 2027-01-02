@@ -4,7 +4,7 @@ import { IconButton, NextIcon, PreviousIcon } from "../../components";
 import { createModule } from "../../config";
 import { ACTION_NEXT, ACTION_PREV, MODULE_NAVIGATION } from "../../consts";
 import { useLoseFocus } from "../../hooks";
-import { ComponentProps, Label, RenderFunction } from "../../types";
+import type { ComponentProps, Label, RenderFunction } from "../../types";
 import { cssClass } from "../../utils";
 import { useController } from "../Controller";
 import { useKeyboardNavigation } from "./useKeyboardNavigation";

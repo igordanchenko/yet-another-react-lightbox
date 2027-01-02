@@ -3,8 +3,8 @@ import * as React from "react";
 import { CLASS_SLIDE, CLASS_SLIDE_WRAPPER } from "../../consts";
 import { useEventCallback } from "../../hooks/useEventCallback";
 import { usePointerEvents } from "../../hooks/usePointerEvents";
-import { UseSensors } from "../../hooks/useSensors";
-import { ControllerSettings } from "../../types";
+import type { UseSensors } from "../../hooks/useSensors";
+import type { ControllerSettings } from "../../types";
 import { cssClass } from "../../utils";
 
 enum Gesture {

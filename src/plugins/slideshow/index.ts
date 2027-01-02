@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { PLUGIN_SLIDESHOW } from "../..";
+import type { PLUGIN_SLIDESHOW } from "../..";
 import { Slideshow } from "./Slideshow";
 
 declare module "../../types" {

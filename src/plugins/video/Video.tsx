@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { PluginProps, Slide, SlideVideo } from "../..";
+import type { PluginProps, Slide, SlideVideo } from "../..";
 import { resolveVideoProps } from "./props";
 import { VideoSlide } from "./VideoSlide";
 

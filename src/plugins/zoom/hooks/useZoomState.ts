@@ -1,7 +1,7 @@
 import * as React from "react";
 
+import type { ContainerRect } from "../../..";
 import {
-  ContainerRect,
   isImageSlide,
   round,
   useController,

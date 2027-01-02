@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { PLUGIN_ROTATE } from "../..";
+import type { PLUGIN_ROTATE } from "../..";
 import { Rotate } from "./Rotate";
 
 declare module "../../types" {

@@ -5,7 +5,7 @@ import { createModule } from "../config";
 import { ACTION_CLOSE, MODULE_TOOLBAR } from "../consts";
 import { useLayoutEffect } from "../hooks";
 import { useContainerRect } from "../hooks/useContainerRect";
-import { ComponentProps } from "../types";
+import type { ComponentProps } from "../types";
 import { composePrefix, cssClass } from "../utils";
 import { useController } from "./Controller";
 

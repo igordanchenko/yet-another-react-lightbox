@@ -1,13 +1,5 @@
-import {
-  ContainerRect,
-  isImageFitCover,
-  isImageSlide,
-  round,
-  Slide,
-  useLightboxProps,
-  useLightboxState,
-  useSlideRotation,
-} from "../../..";
+import type { ContainerRect, Slide } from "../../..";
+import { isImageFitCover, isImageSlide, round, useLightboxProps, useLightboxState, useSlideRotation } from "../../..";
 import { defaultZoomProps } from "../props";
 import { useZoomProps } from "./useZoomProps";
 

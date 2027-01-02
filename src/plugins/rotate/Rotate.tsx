@@ -1,6 +1,7 @@
 import * as React from "react";
 
-import { addToolbarButton, createModule, PLUGIN_ROTATE, PluginProps } from "../..";
+import type { PluginProps } from "../..";
+import { addToolbarButton, createModule, PLUGIN_ROTATE } from "../..";
 import { resolveRotateProps } from "./props";
 import { RotateContextProvider } from "./RotateContext";
 import { RotateToolbarControl } from "./RotateToolbarControl";

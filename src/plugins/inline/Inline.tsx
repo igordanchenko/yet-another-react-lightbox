@@ -1,4 +1,5 @@
-import { ACTION_CLOSE, createModule, MODULE_NO_SCROLL, MODULE_PORTAL, PLUGIN_INLINE, PluginProps } from "../..";
+import type { PluginProps } from "../..";
+import { ACTION_CLOSE, createModule, MODULE_NO_SCROLL, MODULE_PORTAL, PLUGIN_INLINE } from "../..";
 import { InlineContainer } from "./InlineContainer";
 
 /** Inline plugin */

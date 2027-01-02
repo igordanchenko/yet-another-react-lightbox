@@ -1,4 +1,4 @@
-import { PLUGIN_SHARE } from "../..";
+import type { PLUGIN_SHARE } from "../..";
 import { Share } from "./Share";
 
 export { isShareSupported } from "./utils";

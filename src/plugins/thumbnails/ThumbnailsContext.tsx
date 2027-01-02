@@ -1,6 +1,7 @@
 import * as React from "react";
 
-import { clsx, ComponentProps, cssClass, LightboxPropsProvider, makeUseContext, ThumbnailsRef } from "../..";
+import type { ComponentProps, ThumbnailsRef } from "../..";
+import { clsx, cssClass, LightboxPropsProvider, makeUseContext } from "../..";
 import { resolveThumbnailsProps } from "./props";
 import { ThumbnailsTrack } from "./ThumbnailsTrack";
 import { cssPrefix } from "./utils";

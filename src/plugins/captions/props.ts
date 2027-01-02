@@ -1,4 +1,5 @@
-import { LightboxProps, useLightboxProps } from "../..";
+import type { LightboxProps } from "../..";
+import { useLightboxProps } from "../..";
 
 export const defaultCaptionsProps = {
   descriptionTextAlign: "start" as const,

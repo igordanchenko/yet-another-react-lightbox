@@ -4,7 +4,7 @@ import { ImageSlide } from "../components";
 import { createModule } from "../config";
 import { CLASS_FLEX_CENTER, CLASS_SLIDE, MODULE_CAROUSEL } from "../consts";
 import { useA11yContext, useDocumentContext, useLightboxProps, useLightboxState, useSlideRotation } from "../contexts";
-import { ComponentProps, Slide } from "../types";
+import type { ComponentProps, Slide } from "../types";
 import {
   calculatePreload,
   clsx,

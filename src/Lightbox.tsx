@@ -18,7 +18,7 @@ import {
   ToolbarModule,
 } from "./modules";
 import { LightboxDefaultProps } from "./props";
-import { AnimationSettings, ComponentProps, LightboxExternalProps, Node } from "./types";
+import type { AnimationSettings, ComponentProps, LightboxExternalProps, Node } from "./types";
 import { parseInt } from "./utils";
 
 function renderNode(node: Node, props: ComponentProps): React.ReactElement {

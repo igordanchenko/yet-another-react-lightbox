@@ -11,8 +11,8 @@ import {
   MODULE_PORTAL,
 } from "../../consts";
 import { useDocumentContext, useEvents, useLightboxDispatch, useLightboxState } from "../../contexts";
+import type { SubscribeSensors } from "../../hooks";
 import {
-  SubscribeSensors,
   useAnimation,
   useContainerRect,
   useDelay,
@@ -21,7 +21,7 @@ import {
   useRTL,
   useSensors,
 } from "../../hooks";
-import { Callback, ComponentProps, ContainerRect, ControllerRef } from "../../types";
+import type { Callback, ComponentProps, ContainerRect, ControllerRef } from "../../types";
 import {
   cleanup,
   clsx,

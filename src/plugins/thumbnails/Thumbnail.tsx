@@ -1,5 +1,6 @@
 import * as React from "react";
 
+import type { RenderThumbnailProps, Slide } from "../..";
 import {
   CLASS_FLEX_CENTER,
   clsx,
@@ -10,8 +11,6 @@ import {
   ImageSlide,
   isImageSlide,
   makeComposePrefix,
-  RenderThumbnailProps,
-  Slide,
   translateSlideCounter,
   useDocumentContext,
   useEventCallback,

@@ -1,4 +1,4 @@
-import { PLUGIN_DOWNLOAD } from "../..";
+import type { PLUGIN_DOWNLOAD } from "../..";
 import { Download } from "./Download";
 
 declare module "../../types" {

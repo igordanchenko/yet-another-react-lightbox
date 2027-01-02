@@ -1,4 +1,4 @@
-import { LightboxProps } from "../..";
+import type { LightboxProps } from "../..";
 
 export const defaultZoomProps = {
   minZoom: 1,

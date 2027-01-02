@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { Slide } from "../types";
+import type { Slide } from "../types";
 import { normalizeRotation } from "../utils";
 
 export type SlideRotationContextType = (slide: Slide) => number;

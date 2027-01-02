@@ -2,7 +2,8 @@ import { act, render, screen } from "@testing-library/react";
 import * as React from "react";
 import { vi } from "vitest";
 
-import { isImageSlide, LightboxExternalProps, SlideshowRef } from "../../../src";
+import type { LightboxExternalProps, SlideshowRef } from "../../../src";
+import { isImageSlide } from "../../../src";
 import { Slideshow } from "../../../src/plugins";
 import { expectToContainButton, lightbox } from "../../test-utils";
 

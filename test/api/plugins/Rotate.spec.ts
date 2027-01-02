@@ -2,15 +2,8 @@ import { act, render, screen } from "@testing-library/react";
 import * as React from "react";
 import { vi } from "vitest";
 
-import {
-  ContainerRect,
-  ImageSlide,
-  isImageSlide,
-  LightboxExternalProps,
-  RotateRef,
-  Slide,
-  ZoomRef,
-} from "../../../src";
+import type { ContainerRect, LightboxExternalProps, RotateRef, Slide, ZoomRef } from "../../../src";
+import { ImageSlide, isImageSlide } from "../../../src";
 import { Rotate, Thumbnails, Zoom } from "../../../src/plugins";
 import {
   clickButton,

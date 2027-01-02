@@ -1,13 +1,7 @@
 import * as React from "react";
 
-import {
-  addToolbarButton,
-  createModule,
-  MODULE_CONTROLLER,
-  PLUGIN_FULLSCREEN,
-  PLUGIN_THUMBNAILS,
-  PluginProps,
-} from "../..";
+import type { PluginProps } from "../..";
+import { addToolbarButton, createModule, MODULE_CONTROLLER, PLUGIN_FULLSCREEN, PLUGIN_THUMBNAILS } from "../..";
 import { resolveThumbnailsProps } from "./props";
 import { ThumbnailsButton } from "./ThumbnailsButton";
 import { ThumbnailsContextProvider } from "./ThumbnailsContext";
