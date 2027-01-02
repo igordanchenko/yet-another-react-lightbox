@@ -203,7 +203,7 @@ export function VideoSlide({ slide, offset }: VideoSlideProps) {
           className={clsx(cssClass("video_container"), cssClass(CLASS_FLEX_CENTER), cssClass(CLASS_SLIDE_WRAPPER))}
         >
           {containerRect && (
-            // eslint-disable-next-line jsx-a11y/media-has-caption
+            // oxlint-disable-next-line jsx-a11y/media-has-caption
             <video
               ref={setVideoRef}
               poster={poster}

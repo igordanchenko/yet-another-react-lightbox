@@ -59,7 +59,7 @@ export function useAnimation<T>(nodeRef: React.RefObject<HTMLElement | null>, co
         try {
           animation.current = nodeRef.current.animate?.(keyframes, { duration, easing });
         } catch (err) {
-          // eslint-disable-next-line no-console
+          // oxlint-disable-next-line no-console
           console.error(err);
         }
 

@@ -16,9 +16,7 @@ export function parseContentDispositionFilename(disposition: string | null) {
       if (decoded) {
         return decoded;
       }
-    } catch (_) {
-      //
-    }
+    } catch {}
   }
 
   const plain = /filename\s*=\s*("[^"]*"|[^;]+)/i.exec(disposition);
@@ -39,7 +37,7 @@ function download(url: string, name?: string) {
     saveAs(xhr.response, name || parseContentDispositionFilename(getContentDisposition(xhr)));
   };
   xhr.onerror = () => {
-    // eslint-disable-next-line no-console
+    // oxlint-disable-next-line no-console
     console.error("Failed to download file");
   };
   xhr.send();
@@ -50,16 +48,14 @@ function corsEnabled(url: string) {
   xhr.open("HEAD", url, false);
   try {
     xhr.send();
-  } catch (_) {
-    //
-  }
+  } catch {}
   return xhr.status >= 200 && xhr.status <= 299;
 }
 
 function click(link: HTMLAnchorElement) {
   try {
     link.dispatchEvent(new MouseEvent("click"));
-  } catch (_) {
+  } catch {
     const event = document.createEvent("MouseEvents");
     event.initMouseEvent("click", true, true, window, 0, 0, 0, 80, 20, false, false, false, false, 0, null);
     link.dispatchEvent(event);

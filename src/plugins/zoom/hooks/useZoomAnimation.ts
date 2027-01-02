@@ -31,7 +31,7 @@ export function useZoomAnimation(
           },
         );
       } catch (err) {
-        // eslint-disable-next-line no-console
+        // oxlint-disable-next-line no-console
         console.error(err);
       }
 

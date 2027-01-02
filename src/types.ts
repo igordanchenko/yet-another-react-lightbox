@@ -472,11 +472,9 @@ export type DeepPartial<T extends object, K extends keyof T = keyof T, E extends
   [P in K]?: DeepPartialValue<T[P], E>;
 };
 
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
 export type DeepPartialValue<T, E extends string = never> = T extends readonly any[]
   ? T
-  : // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    T extends (...props: any[]) => any
+  : T extends (...props: any[]) => any
     ? T
     : T extends object
       ? {

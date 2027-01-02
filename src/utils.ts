@@ -183,6 +183,6 @@ export function makeInertWhen(condition: boolean) {
 }
 
 export function reflow(node: HTMLElement) {
-  // eslint-disable-next-line @typescript-eslint/no-unused-expressions
+  // oxlint-disable-next-line no-unused-expressions
   node.scrollTop;
 }

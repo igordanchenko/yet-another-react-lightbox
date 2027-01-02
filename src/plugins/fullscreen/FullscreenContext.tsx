@@ -68,9 +68,7 @@ export function FullscreenContextProvider({ fullscreen: fullscreenProps, on, chi
       } else if (container.msRequestFullscreen) {
         container.msRequestFullscreen();
       }
-    } catch (_) {
-      //
-    }
+    } catch {}
   }, []);
 
   const exit = React.useCallback(() => {
@@ -87,9 +85,7 @@ export function FullscreenContextProvider({ fullscreen: fullscreenProps, on, chi
       } else if (ownerDocument.msExitFullscreen) {
         ownerDocument.msExitFullscreen();
       }
-    } catch (_) {
-      //
-    }
+    } catch {}
   }, [getFullscreenElement, getOwnerDocument]);
 
   React.useEffect(() => {

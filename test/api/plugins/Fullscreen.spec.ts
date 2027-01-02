@@ -38,7 +38,7 @@ function init(
   Object.defineProperty(Element.prototype, requestFullscreen, {
     value: define
       ? function (this: HTMLElement) {
-          // eslint-disable-next-line @typescript-eslint/no-this-alias
+          // oxlint-disable-next-line typescript/no-this-alias
           element = this;
           dispatchFullscreenChangeEvent();
           return Promise.resolve();

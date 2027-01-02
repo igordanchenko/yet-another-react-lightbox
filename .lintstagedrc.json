@@ -1,5 +1,5 @@
 {
-  "*.{js,cjs,mjs,ts,cts,mts,jsx,tsx}": ["eslint --fix", "prettier --write"],
+  "*.{js,cjs,mjs,ts,cts,mts,jsx,tsx}": ["oxlint --fix", "prettier --write"],
   "!*.{js,cjs,mjs,ts,cts,mts,jsx,tsx,scss}": "prettier --write --ignore-unknown",
   "*.scss": ["stylelint", "prettier --write"]
 }
